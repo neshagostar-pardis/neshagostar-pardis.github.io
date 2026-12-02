@@ -1,24 +1,8 @@
 {
- "generated_at": "2026-12-02T11:37:31+03:30",
+ "generated_at": "2026-12-02T13:37:38+03:30",
  "since": "2026-10-14",
  "cleared_at": null,
  "runs": [
-  {
-   "date": "2026-11-02",
-   "at": "2026-11-02T14:16:15+03:30",
-   "event": "timer",
-   "result": "partial",
-   "llm_status": "ok",
-   "steps": {
-    "rates": "success",
-    "build": "success",
-    "seo": "success",
-    "save": "success",
-    "llm": "success",
-    "tenders": "success",
-    "exchange": "failure"
-   }
-  },
   {
    "date": "2026-11-03",
    "at": "2026-11-03T02:30:19+03:30",
@@ -1922,11 +1906,27 @@
     "tenders": "skipped",
     "exchange": "skipped"
    }
+  },
+  {
+   "date": "2026-12-02",
+   "at": "2026-12-02T13:37:38+03:30",
+   "event": "timer",
+   "result": "failed",
+   "llm_status": "ok",
+   "steps": {
+    "rates": "failure",
+    "build": "skipped",
+    "seo": "skipped",
+    "save": "skipped",
+    "llm": "success",
+    "tenders": "skipped",
+    "exchange": "skipped"
+   }
   }
  ],
  "usage": {
   "month": "2026-12",
-  "minutes": 18,
+  "minutes": 21,
   "limit": 2000
  }
 }
