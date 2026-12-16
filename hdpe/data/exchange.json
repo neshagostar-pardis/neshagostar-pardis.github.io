@@ -108,6 +108,11 @@
      "date": "2026-12-15",
      "jalali": "1405/09/24",
      "avg": 229470
+    },
+    {
+     "date": "2026-12-16",
+     "jalali": "1405/09/25",
+     "avg": 229470
     }
    ],
    "monthly": {
@@ -124,7 +129,7 @@
    "producer": "پتروشیمی جم",
    "class": "PE100",
    "url": "https://iranzayeat.com/prices/search/pscat-60/pstag-327",
-   "fetched_at": "2026-12-15T00:59:13+03:30"
+   "fetched_at": "2026-12-16T04:11:06+03:30"
   },
   "pe80": {
    "daily": [
@@ -227,6 +232,11 @@
      "date": "2026-12-15",
      "jalali": "1405/09/24",
      "avg": 219050
+    },
+    {
+     "date": "2026-12-16",
+     "jalali": "1405/09/25",
+     "avg": 219050
     }
    ],
    "monthly": {
@@ -243,7 +253,7 @@
    "producer": "چند پتروشیمی (امیرکبیر، ایلام، شازند و …)",
    "class": "PE80",
    "url": "https://iranzayeat.com/prices/search/pscat-60/pstag-326",
-   "fetched_at": "2026-12-15T00:59:14+03:30"
+   "fetched_at": "2026-12-16T04:11:07+03:30"
   }
  }
 }
