@@ -1,22 +1,23 @@
 # نشاگستر پردیس — داده‌های امروز
 
-Snapshot built 2026-12-21T08:16:46+03:30 (Asia/Tehran). Index of pages: https://neshagostar-pardis.github.io/llms.txt
+Snapshot built 2026-12-22T00:55:05+03:30 (Asia/Tehran). Index of pages: https://neshagostar-pardis.github.io/llms.txt
 
-## نرخ ارز آزاد (2026-12-21، ۱۴۰۵/۰۹/۳۰)
+## نرخ ارز آزاد (2026-12-22، ۱۴۰۵/۱۰/۰۱)
 
-Free-market rates in toman, fetched 2026-12-21T08:07:47+03:30. Pages: https://neshagostar-pardis.github.io/currency/
+Free-market rates in toman, fetched 2026-12-22T00:46:38+03:30. Pages: https://neshagostar-pardis.github.io/currency/
 
 | ارز | خرید (تومان) | فروش (تومان) |
 |---|---:|---:|
-| دلار آمریکا (USD) | 288,600 | 291,500 |
-| یورو (EUR) | 308,200 | 311,300 |
-| درهم امارات (AED) | 78,580 | 79,370 |
-| لیر ترکیه (TRY) | 5,580 | 5,750 |
+| دلار آمریکا (USD) | 287,700 | 290,600 |
+| یورو (EUR) | 307,700 | 310,800 |
+| درهم امارات (AED) | 78,330 | 79,120 |
+| لیر ترکیه (TRY) | 5,560 | 5,730 |
 
 ### دلار و یورو، ۱۴ روز اخیر (فروش، تومان)
 
 | تاریخ | USD | EUR |
 |---|---:|---:|
+| 2026-12-22 | 290,600 | 310,800 |
 | 2026-12-21 | 291,500 | 311,300 |
 | 2026-12-20 | 289,900 | 309,200 |
 | 2026-12-19 | 291,500 | 311,000 |
@@ -30,11 +31,115 @@ Free-market rates in toman, fetched 2026-12-21T08:07:47+03:30. Pages: https://ne
 | 2026-11-05 | 267,150 | 300,000 |
 | 2026-11-04 | 269,200 | 303,200 |
 | 2026-11-03 | 274,900 | 307,800 |
-| 2026-11-02 | 273,700 | 307,000 |
 
-## مناقصه‌ها و استعلام‌های ۷ روز اخیر (۶۵ مورد)
+## مناقصه‌ها و استعلام‌های ۷ روز اخیر (۷۲ مورد)
 
 Summaries by Neshagostar Pardis; follow the source link for the official notice. Archive: https://neshagostar-pardis.github.io/tenders/
+
+### تامین و خرید لوله کاروگیت و دریچه های فاضلابی مورد نیاز معاونت عمران منطقه
+- نوع: استعلام
+- کارفرما: شهرداری کرج منطقه ۱۰ استان البرز
+- استان: البرز
+- مهلت: 2026-12-28 (۷ دی ۱۴۰۵)
+- انتشار: 2026-12-21 (۳۰ آذر ۱۴۰۵)
+- محصول: لوله کاروگیت، دریچه فاضلاب
+- خلاصه: تأمین و خرید لوله کاروگیت و دریچه‌های فاضلابی برای معاونت عمران شهرداری منطقه ۱۰ کرج در استان البرز.
+- صفحه: https://neshagostar-pardis.github.io/tenders/1405/10/01/#t-fac0f736e9
+- منبع: https://ariatender.net/%D8%A7%D8%B3%D8%AA%D8%B9%D9%84%D8%A7%D9%85-%D9%87%D8%A7/%D8%A2%D8%A8-%D9%88-%D9%81%D8%A7%D8%B6%D9%84%D8%A7%D8%A8/%D8%AA%D8%A7%D9%85%DB%8C%D9%86-%D9%88-%D8%AE%D8%B1%DB%8C%D8%AF-%D9%84%D9%88%D9%84%D9%87-%DA%A9%D8%A7%D8%B1%D9%88%DA%AF%DB%8C%D8%AA-%D9%88-%D8%AF%D8%B1%DB%8C%DA%86%D9%87-%D9%87%D8%A7%DB%8C-%D9%81%D8%A7%D8%B6%D9%84%D8%A7%D8%A8%DB%8C-%D9%85%D9%88%D8%B1%D8%AF-%D9%86%DB%8C%D8%A7%D8%B2-%D9%85%D8%B9%D8%A7%D9%88%D9%86%D8%AA-%D8%B9%D9%85%D8%B1%D8%A7%D9%86-%D9%85%D9%86%D8%B7%D9%82%D9%87، https://mozayedemonaghese.com/front/front/post/4/1881109/%D8%AA%D8%A7%D9%85%DB%8C%D9%86_%D9%88_%D8%AE%D8%B1%DB%8C%D8%AF_%D9%84%D9%88%D9%84%D9%87_%DA%A9%D8%A7%D8%B1%D9%88%DA%AF%DB%8C%D8%AA_%D9%88_%D8%AF%D8%B1%DB%8C%DA%86%D9%87_%D9%87%D8%A7%DB%8C_%D9%81%D8%A7%D8%B6%D9%84%D8%A7%D8%A8%DB%8C_%D9%85%D9%88%D8%B1%D8%AF_%D9%86%DB%8C%D8%A7%D8%B2_%D9%85%D8%B9%D8%A7%D9%88%D9%86%D8%AA_%D8%B9%D9%85%D8%B1%D8%A7%D9%86_%D9%85%D9%86%D8%B7%D9%82%D9%87/%D9%BE%D9%84%DB%8C_%D8%A7%D8%AA%DB%8C%D9%84%D9%86، https://irantender.net/user.php?section=tender&category=details&id=6283174
+
+### تجدید بهسازی مخزن پلی اتیلن بوستان های سمیه ، آلاله
+- نوع: استعلام
+- کارفرما: شهرداری منطقه دو مشهد استان خراسان رضوی
+- استان: خراسان رضوی
+- مهلت: 2026-12-27 (۶ دی ۱۴۰۵)
+- انتشار: 2026-12-21 (۳۰ آذر ۱۴۰۵)
+- محصول: مخزن پلی‌اتیلن
+- خلاصه: تجدید بهسازی مخزن پلی‌اتیلن بوستان‌های سمیه و آلاله توسط شهرداری منطقه دو مشهد.
+- صفحه: https://neshagostar-pardis.github.io/tenders/1405/10/01/#t-fda183a4bf
+- منبع: https://ariatender.net/%D8%A7%D8%B3%D8%AA%D8%B9%D9%84%D8%A7%D9%85-%D9%87%D8%A7/%D9%81%D9%84%D8%B2%D8%A7%D8%AA-%D9%88-%D8%B3%D8%A7%D8%B2%D9%87-%D9%87%D8%A7%DB%8C-%D9%81%D9%84%D8%B2%DB%8C/%D8%AA%D8%AC%D8%AF%DB%8C%D8%AF-%D8%A8%D9%87%D8%B3%D8%A7%D8%B2%DB%8C-%D9%85%D8%AE%D8%B2%D9%86-%D9%BE%D9%84%DB%8C-%D8%A7%D8%AA%DB%8C%D9%84%D9%86-%D8%A8%D9%88%D8%B3%D8%AA%D8%A7%D9%86-%D9%87%D8%A7%DB%8C-%D8%B3%D9%85%DB%8C%D9%87-%D8%A2%D9%84%D8%A7%D9%84%D9%87-، https://mozayedemonaghese.com/front/front/post/4/1881716/%D8%AA%D8%AC%D8%AF%DB%8C%D8%AF_%D8%A8%D9%87%D8%B3%D8%A7%D8%B2%DB%8C_%D9%85%D8%AE%D8%B2%D9%86_%D9%BE%D9%84%DB%8C_%D8%A7%D8%AA%DB%8C%D9%84%D9%86_%D8%A8%D9%88%D8%B3%D8%AA%D8%A7%D9%86_%D9%87%D8%A7%DB%8C_%D8%B3%D9%85%DB%8C%D9%87_%D8%A2%D9%84%D8%A7%D9%84%D9%87/%D8%AA%D9%88%D9%84%DB%8C%D8%AF%DA%A9%D9%86%D9%86%D8%AF%D9%87_%D8%A7%D9%86%D9%88%D8%A7%D8%B9_%D9%85%D8%AE%D8%A7%D8%B2%D9%86، https://irantender.net/user.php?section=tender&category=details&id=6284764
+
+### استعلام بهسازی پکیج تصفیه خانه فاضلاب گرمسار تکمیل و بارگذاری کلیه اسناد مندرج در فرم شماره یک الزامی می باشد
+- نوع: استعلام
+- کارفرما: شرکت آب و فاضلاب استان سمنان
+- استان: سمنان / گرمسار
+- مهلت: 2026-12-28 (۷ دی ۱۴۰۵)
+- انتشار: 2026-12-21 (۳۰ آذر ۱۴۰۵)
+- محصول: پکیج تصفیه فاضلاب
+- خلاصه: بهسازی پکیج تصفیه‌خانه فاضلاب گرمسار توسط شرکت آب و فاضلاب استان سمنان.
+- صفحه: https://neshagostar-pardis.github.io/tenders/1405/10/01/#t-7adf86e96d
+- منبع: https://mozayedemonaghese.com/front/front/post/4/1880059/%D8%A8%D9%87%D8%B3%D8%A7%D8%B2%DB%8C_%D9%BE%DA%A9%DB%8C%D8%AC_%D8%AA%D8%B5%D9%81%DB%8C%D9%87_%D8%AE%D8%A7%D9%86%D9%87_%D9%81%D8%A7%D8%B6%D9%84%D8%A7%D8%A8_%DA%AF%D8%B1%D9%85%D8%B3%D8%A7%D8%B1_%D8%AA%DA%A9%D9%85%DB%8C%D9%84_%D9%88_%D8%A8%D8%A7%D8%B1%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C_%DA%A9%D9%84%DB%8C%D9%87_%D8%A7%D8%B3%D9%86%D8%A7%D8%AF_%D9%85%D9%86%D8%AF%D8%B1%D8%AC_%D8%AF%D8%B1_%D9%81%D8%B1%D9%85_%D8%B4%D9%85%D8%A7%D8%B1%D9%87_%DB%8C%DA%A9_%D8%A7%D9%84%D8%B2%D8%A7%D9%85%DB%8C_%D9%85%DB%8C_%D8%A8%D8%A7%D8%B4%D8%AF/%D8%AA%D8%B5%D9%81%DB%8C%D9%87_%D8%A2%D8%A8_%D8%AE%D8%A7%D9%86%DA%AF%DB%8C_%D9%88_%D8%B5%D9%86%D8%B9%D8%AA%DB%8C، https://irantender.net/user.php?section=tender&category=details&id=6284060
+
+### مناقصه تأمین کالا و اجرای شبکه فاضلاب جویبار و آبرسانی روستای هردورود نور
+- نوع: مناقصه
+- استان: مازندران
+- مهلت: 2026-12-27 (۶ دی ۱۴۰۵)
+- انتشار: 2026-12-21 (۳۰ آذر ۱۴۰۵)
+- محصول: شبکه فاضلاب
+- خلاصه: تأمین کالا و اجرای شبکه فاضلاب جویبار و آب‌رسانی روستای هردورود نور در مازندران.
+- صفحه: https://neshagostar-pardis.github.io/tenders/1405/10/01/#t-4c2a0538cf
+- منبع: https://www.hezarehinfo.net/tenders/nid11563429
+
+### استعلام نصب ۵۰۰ فقره انشعاب فاضلاب در سطح شهر بجنورد (منطقه یک)
+- نوع: استعلام
+- کارفرما: امور آب و فاضلاب شهرستان بجنورد استان خراسان شمالی
+- استان: خراسان شمالی / بجنورد
+- مهلت: 2026-12-26 (۵ دی ۱۴۰۵)
+- انتشار: 2026-12-21 (۳۰ آذر ۱۴۰۵)
+- محصول: انشعاب فاضلاب
+- خلاصه: نصب ۵۰۰ فقره انشعاب فاضلاب در منطقه یک شهر بجنورد توسط امور آب و فاضلاب بجنورد.
+- صفحه: https://neshagostar-pardis.github.io/tenders/1405/10/01/#t-4d72a8e242
+- منبع: https://mozayedemonaghese.com/front/front/post/4/1880396/%D9%86%D8%B5%D8%A8_500_%D9%81%D9%82%D8%B1%D9%87_%D8%A7%D9%86%D8%B4%D8%B9%D8%A7%D8%A8_%D9%81%D8%A7%D8%B6%D9%84%D8%A7%D8%A8_%D8%AF%D8%B1_%D8%B3%D8%B7%D8%AD_%D8%B4%D9%87%D8%B1_%D8%A8%D8%AC%D9%86%D9%88%D8%B1%D8%AF_%D9%85%D9%86%D8%B7%D9%82%D9%87_%DB%8C%DA%A9/%D9%BE%DB%8C%D9%85%D8%A7%D9%86%DA%A9%D8%A7%D8%B1%D8%A7%D9%86_%D8%A2%D8%A8_%D9%88_%D9%81%D8%A7%D8%B6%D9%84%D8%A7%D8%A8، https://irantender.net/user.php?section=tender&category=details&id=6284286
+
+### مناقصه اجرای خطوط فاضلابرو و نصب انشعابات فاضلاب
+- نوع: مناقصه
+- استان: تهران
+- مهلت: 2026-12-28 (۷ دی ۱۴۰۵)
+- انتشار: 2026-12-21 (۳۰ آذر ۱۴۰۵)
+- محصول: شبکه فاضلاب، انشعاب فاضلاب
+- خلاصه: مناقصه اجرای خطوط فاضلاب‌رو و نصب انشعابات فاضلاب در استان تهران.
+- صفحه: https://neshagostar-pardis.github.io/tenders/1405/10/01/#t-be34e06636
+- منبع: https://www.hezarehinfo.net/tenders/nid11562592، https://www.hezarehinfo.net/tenders/nid11561969
+
+### مناقصه اجرای خطوط فاضلابرو پراکنده به همراه نصب انشعابات فاضلاب به صورت پراکنده درسطح منطقه یک آبفا تهران
+- نوع: مناقصه
+- کارفرما: شرکت فاضلاب تهران
+- استان: تهران
+- مهلت: 2026-12-28 (۷ دی ۱۴۰۵)
+- انتشار: 2026-12-21 (۳۰ آذر ۱۴۰۵)
+- محصول: شبکه فاضلاب، انشعاب فاضلاب
+- خلاصه: اجرای خطوط فاضلاب‌رو پراکنده و نصب انشعابات فاضلاب در منطقه یک آبفا تهران توسط شرکت فاضلاب تهران.
+- صفحه: https://neshagostar-pardis.github.io/tenders/1405/10/01/#t-68bc5927b4
+- منبع: https://www.hezarehinfo.net/tenders/nid11562674، https://www.hezarehinfo.net/tenders/nid11562662، https://mozayedemonaghese.com/front/front/post/2/1878801/%D8%B9%D9%85%D9%88%D9%85%DB%8C_%D9%87%D9%85%D8%B2%D9%85%D8%A7%D9%86_%D8%A8%D8%A7_%D8%A7%D8%B1%D8%B2%DB%8C%D8%A7%D8%A8%DB%8C_%DB%8C%DA%A9%D9%BE%D8%A7%D8%B1%DA%86%D9%87_%DB%8C%DA%A9_%D9%85%D8%B1%D8%AD%D9%84%D9%87_%D8%A7%DB%8C_%D8%A7%D8%AC%D8%B1%D8%A7%DB%8C_%D8%AE%D8%B7%D9%88%D8%B7_%D9%81%D8%A7%D8%B6%D9%84%D8%A7%D8%A8%D8%B1%D9%88_%D9%BE%D8%B1%D8%A7%DA%A9%D9%86%D8%AF%D9%87_%D8%A8%D9%87_%D9%87%D9%85%D8%B1%D8%A7%D9%87_%D9%86%D8%B5%D8%A8_%D8%A7%D9%86%D8%B4%D8%B9%D8%A7%D8%A8%D8%A7%D8%AA_%D9%81%D8%A7%D8%B6%D9%84%D8%A7%D8%A8_%D8%A8%D9%87_%D8%A8%D9%87_%D8%B5%D9%88%D8%B1%D8%AA_%D9%BE%D8%B1%D8%A7%DA%A9%D9%86%D8%AF%D9%87_%D8%AF%D8%B1_%D8%B3%D8%B7%D8%AD_%D9%85%D9%86%D8%B7%D9%82%D9%87_5_%D8%A2%D8%A8%D9%81%D8%A7_%D8%AA%D9%87%D8%B1%D8%A7%D9%86/%D8%A2%D8%A8_%D9%88_%D9%81%D8%A7%D8%B6%D9%84%D8%A7%D8%A8، https://mozayedemonaghese.com/front/front/post/2/1878774/%D8%B9%D9%85%D9%88%D9%85%DB%8C_%D9%87%D9%85%D8%B2%D9%85%D8%A7%D9%86_%D8%A8%D8%A7_%D8%A7%D8%B1%D8%B2%DB%8C%D8%A7%D8%A8%DB%8C_%DB%8C%DA%A9%D9%BE%D8%A7%D8%B1%DA%86%D9%87_%DB%8C%DA%A9_%D9%85%D8%B1%D8%AD%D9%84%D9%87_%D8%A7%DB%8C_%D8%A7%D8%AC%D8%B1%D8%A7%DB%8C_%D8%AE%D8%B7%D9%88%D8%B7_%D9%81%D8%A7%D8%B6%D9%84%D8%A7%D8%A8%D8%B1%D9%88_%D9%BE%D8%B1%D8%A7%DA%A9%D9%86%D8%AF%D9%87_%D8%A8%D9%87_%D9%87%D9%85%D8%B1%D8%A7%D9%87_%D9%86%D8%B5%D8%A8_%D8%A7%D9%86%D8%B4%D8%B9%D8%A7%D8%A8%D8%A7%D8%AA_%D9%81%D8%A7%D8%B6%D9%84%D8%A7%D8%A8_%D8%A8%D9%87_%D8%B5%D9%88%D8%B1%D8%AA_%D9%BE%D8%B1%D8%A7%DA%A9%D9%86%D8%AF%D9%87_%D8%AF%D8%B1%D8%B3%D8%B7%D8%AD_%D9%85%D9%86%D8%B7%D9%82%D9%87_%DB%8C%DA%A9_%D8%A2%D8%A8%D9%81%D8%A7_%D8%AA%D9%87%D8%B1%D8%A7%D9%86/%D8%A2%D8%A8_%D9%88_%D9%81%D8%A7%D8%B6%D9%84%D8%A7%D8%A8
+
+### توسعه و اصلاح شبکه فاضلاب در سطح منطقه فلاورجان شماره ۲۱۰-۴-۴۰۵
+- نوع: مناقصه
+- استان: اصفهان
+- مهلت: 2027-01-03 (۱۳ دی ۱۴۰۵)
+- انتشار: 2026-12-21 (۳۰ آذر ۱۴۰۵)
+- محصول: شبکه فاضلاب
+- خلاصه: توسعه و اصلاح شبکه فاضلاب در منطقه فلاورجان استان اصفهان.
+- صفحه: https://neshagostar-pardis.github.io/tenders/1405/10/01/#t-a6cd430421
+- منبع: https://ariatender.net/%D9%85%D9%86%D8%A7%D9%82%D8%B5%D8%A7%D8%AA/%D8%A2%D8%A8-%D9%88-%D9%81%D8%A7%D8%B6%D9%84%D8%A7%D8%A8/%D8%AA%D9%88%D8%B3%D8%B9%D9%87-%D9%88-%D8%A7%D8%B5%D9%84%D8%A7%D8%AD-%D8%B4%D8%A8%DA%A9%D9%87-%D9%81%D8%A7%D8%B6%D9%84%D8%A7%D8%A8-%D8%AF%D8%B1-%D8%B3%D8%B7%D8%AD-%D9%85%D9%86%D8%B7%D9%82%D9%87-%D9%81%D9%84%D8%A7%D9%88%D8%B1%D8%AC%D8%A7%D9%86-%D8%B4%D9%85%D8%A7%D8%B1%D9%87-210-4-405
+
+### استعلام استعلام اجرای قسمتی از خط انتقال فاضلاب دهلران
+- نوع: استعلام
+- کارفرما: شرکت آب و فاضلاب استان ایلام
+- استان: ایلام / ایلام
+- مهلت: 2026-12-27 (۶ دی ۱۴۰۵)
+- محصول: خط انتقال فاضلاب
+- خلاصه: شرکت آب و فاضلاب استان ایلام برای اجرای بخشی از خط انتقال فاضلاب دهلران استعلام داده است.
+- صفحه: https://neshagostar-pardis.github.io/tenders/1405/10/01/#t-0064d81fb4
+- منبع: https://mozayedemonaghese.com/front/front/post/4/1879159/%D8%A7%D8%B3%D8%AA%D8%B9%D9%84%D8%A7%D9%85_%D8%A7%D8%AC%D8%B1%D8%A7%DB%8C_%D9%82%D8%B3%D9%85%D8%AA%DB%8C_%D8%A7%D8%B2_%D8%AE%D8%B7_%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D9%84_%D9%81%D8%A7%D8%B6%D9%84%D8%A7%D8%A8_%D8%AF%D9%87%D9%84%D8%B1%D8%A7%D9%86/%D9%BE%DB%8C%D9%85%D8%A7%D9%86%DA%A9%D8%A7%D8%B1%D8%A7%D9%86_%D8%A2%D8%A8_%D9%88_%D9%81%D8%A7%D8%B6%D9%84%D8%A7%D8%A8
+
+### استعلام نصب ۴۰۰ فقره انشعابات فاضلاب در سطح شهرشیروان ( زون شمال غربی)
+- نوع: استعلام
+- کارفرما: آب و فاضلاب شهرستان شیروان استان خراسان شمالی
+- استان: خراسان شمالی / شیروان
+- مهلت: 2026-12-27 (۶ دی ۱۴۰۵)
+- محصول: انشعاب فاضلاب
+- خلاصه: آب و فاضلاب شهرستان شیروان برای نصب ۴۰۰ فقره انشعاب فاضلاب در زون شمال غربی شهر شیروان استعلام داده است.
+- صفحه: https://neshagostar-pardis.github.io/tenders/1405/10/01/#t-63d2eb9945
+- منبع: https://mozayedemonaghese.com/front/front/post/4/1878323/%D9%86%D8%B5%D8%A8_400_%D9%81%D9%82%D8%B1%D9%87_%D8%A7%D9%86%D8%B4%D8%B9%D8%A7%D8%A8%D8%A7%D8%AA_%D9%81%D8%A7%D8%B6%D9%84%D8%A7%D8%A8_%D8%AF%D8%B1_%D8%B3%D8%B7%D8%AD_%D8%B4%D9%87%D8%B1%D8%B4%DB%8C%D8%B1%D9%88%D8%A7%D9%86_%D8%B2%D9%88%D9%86_%D8%B4%D9%85%D8%A7%D9%84_%D8%BA%D8%B1%D8%A8%DB%8C/%D8%A7%D9%85%D9%84%D8%A7%DA%A9_%D8%AA%D8%AC%D8%A7%D8%B1%DB%8C
 
 ### خرید ۳۰ متر لوله پلی اتیلن دوجداره کاروگیت با قطر ۱۰۰۰ میلیمتر با کوپلر و واشر به صورت شاخه ۶ متری طبق مشخصات و شرایط پیوست
 - نوع: استعلام
@@ -185,16 +290,6 @@ Summaries by Neshagostar Pardis; follow the source link for the official notice.
 - صفحه: https://neshagostar-pardis.github.io/tenders/1405/09/29/#t-6efe984d3c
 - منبع: https://www.hezarehinfo.net/tenders/nid11552463، https://www.hezarehinfo.net/tenders/nid11552028، https://mozayedemonaghese.com/front/front/post/2/1871770/%D8%B9%D9%85%D9%88%D9%85%DB%8C_%D9%87%D9%85%D8%B2%D9%85%D8%A7%D9%86_%D8%A8%D8%A7_%D8%A7%D8%B1%D8%B2%DB%8C%D8%A7%D8%A8%DB%8C_%DB%8C%DA%A9%D9%BE%D8%A7%D8%B1%DA%86%D9%87_%DB%8C%DA%A9_%D9%85%D8%B1%D8%AD%D9%84%D9%87_%D8%A7%DB%8C_%D8%B9%D9%85%D9%84%DB%8C%D8%A7%D8%AA_%D8%AA%D9%87%DB%8C%D9%87_%D8%A7%D8%B5%D9%84%D8%A7%D8%AD_%D9%88_%D8%AA%D9%88%D8%B3%D8%B9%D9%87_%D8%AE%D8%B7_%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D9%84_%D9%81%D8%A7%D8%B6%D9%84%D8%A7%D8%A8_%D8%B4%D9%87%D8%B1_%D9%85%D9%87%D8%A7%D8%AC%D8%B1%D8%A7%D9%86/%D9%BE%DB%8C%D9%85%D8%A7%D9%86%DA%A9%D8%A7%D8%B1%D8%A7%D9%86_%D8%A2%D8%A8_%D9%88_%D9%81%D8%A7%D8%B6%D9%84%D8%A7%D8%A8
 
-### مناقصه واگذاری احداث و توسعه شبکه جمع آوری فاضلاب
-- نوع: مناقصه
-- استان: آذربایجان غربی
-- مهلت: 2026-12-21 (۳۰ آذر ۱۴۰۵)
-- انتشار: 2026-12-19 (۲۸ آذر ۱۴۰۵)
-- محصول: شبکه جمع‌آوری فاضلاب
-- خلاصه: واگذاری احداث و توسعه شبکه جمع‌آوری فاضلاب در آذربایجان غربی.
-- صفحه: https://neshagostar-pardis.github.io/tenders/1405/09/29/#t-c72394a46c
-- منبع: https://www.hezarehinfo.net/tenders/nid11551943
-
 ### مناقصه توسعه خط انتقال فاضلاب
 - نوع: مناقصه
 - استان: مرکزی
@@ -255,6 +350,16 @@ Summaries by Neshagostar Pardis; follow the source link for the official notice.
 - صفحه: https://neshagostar-pardis.github.io/tenders/1405/09/29/#t-a90845cccf
 - منبع: https://irantender.net/user.php?section=tender&category=details&id=6275169
 
+### مناقصه واگذاری احداث و توسعه شبکه جمع آوری فاضلاب
+- نوع: مناقصه
+- استان: آذربایجان غربی
+- مهلت: 2026-12-21 (۳۰ آذر ۱۴۰۵)
+- انتشار: 2026-12-19 (۲۸ آذر ۱۴۰۵)
+- محصول: شبکه جمع‌آوری فاضلاب
+- خلاصه: واگذاری احداث و توسعه شبکه جمع‌آوری فاضلاب در آذربایجان غربی.
+- صفحه: https://neshagostar-pardis.github.io/tenders/1405/09/29/#t-c72394a46c
+- منبع: https://www.hezarehinfo.net/tenders/nid11551943
+
 ### استعلام استعلام قیمت احداث کانال بتنی هدایت سیلاب بخش مجاور و بعد از تصفیه خانه فاضلاب شهرک صنعتی کنارک
 - نوع: استعلام
 - کارفرما: شرکت شهرک های صنعتی استان سیستان و بلوچستان
@@ -285,17 +390,6 @@ Summaries by Neshagostar Pardis; follow the source link for the official notice.
 - صفحه: https://neshagostar-pardis.github.io/tenders/1405/09/27/#t-b9f6e7a25c
 - منبع: https://irantender.net/user.php?section=tender&category=details&id=6272904
 
-### خرید لوله کاروگیت
-- نوع: استعلام
-- کارفرما: شهرداری جورقان استان همدان
-- استان: همدان
-- مهلت: 2026-12-21 (۳۰ آذر ۱۴۰۵)
-- انتشار: 2026-12-16 (۲۵ آذر ۱۴۰۵)
-- محصول: لوله کاروگیت
-- خلاصه: شهرداری جورقان در استان همدان برای خرید لوله کاروگیت استعلام داده است.
-- صفحه: https://neshagostar-pardis.github.io/tenders/1405/09/26/#t-7c8af027db
-- منبع: https://ariatender.net/%D8%A7%D8%B3%D8%AA%D8%B9%D9%84%D8%A7%D9%85-%D9%87%D8%A7/%D9%84%D9%88%D9%84%D9%87-%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D9%88-%D8%B4%DB%8C%D8%B1%D8%A2%D9%84%D8%A7%D8%AA/%D8%AE%D8%B1%DB%8C%D8%AF-%D9%84%D9%88%D9%84%D9%87-%DA%A9%D8%A7%D8%B1%D9%88%DA%AF%DB%8C%D8%AA-1797423151217، https://mozayedemonaghese.com/front/front/post/4/1868441/%D8%AE%D8%B1%DB%8C%D8%AF_%D9%84%D9%88%D9%84%D9%87_%DA%A9%D8%A7%D8%B1%D9%88%DA%AF%DB%8C%D8%AA/%D8%A7%D9%86%D9%88%D8%A7%D8%B9_%D9%84%D9%88%D9%84%D9%87_%D9%84%D9%86%D8%B3، https://irantender.net/user.php?section=tender&category=details&id=6270995
-
 ### خرید لوله کاروگیت نمره ۲۰۰،۳۱۵،۴۰۰
 - نوع: استعلام
 - کارفرما: شهرداری میانه استان اذربایجان شرقی
@@ -306,6 +400,17 @@ Summaries by Neshagostar Pardis; follow the source link for the official notice.
 - خلاصه: شهرداری میانه برای خرید لوله کاروگیت نمره ۲۰۰، ۳۱۵ و ۴۰۰ استعلام داده است.
 - صفحه: https://neshagostar-pardis.github.io/tenders/1405/09/26/#t-c00c16e477
 - منبع: https://ariatender.net/%D8%A7%D8%B3%D8%AA%D8%B9%D9%84%D8%A7%D9%85-%D9%87%D8%A7/%D8%AA%D8%A7%D8%B3%DB%8C%D8%B3%D8%A7%D8%AA-%D8%A7%D9%84%DA%A9%D8%AA%D8%B1%DB%8C%DA%A9%DB%8C-%D9%88-%D9%85%DA%A9%D8%A7%D9%86%DB%8C%DA%A9%DB%8C/%D8%AE%D8%B1%DB%8C%D8%AF-%D9%84%D9%88%D9%84%D9%87-%DA%A9%D8%A7%D8%B1%D9%88%DA%AF%DB%8C%D8%AA-%D9%86%D9%85%D8%B1%D9%87-200-315-400، https://mozayedemonaghese.com/front/front/post/4/1866252/%D8%AE%D8%B1%DB%8C%D8%AF_%D9%84%D9%88%D9%84%D9%87_%DA%A9%D8%A7%D8%B1%D9%88%DA%AF%DB%8C%D8%AA_%D9%86%D9%85%D8%B1%D9%87_200315400/%D8%A7%D9%86%D9%88%D8%A7%D8%B9_%D9%84%D9%88%D9%84%D9%87_%D9%84%D9%86%D8%B3، https://irantender.net/user.php?section=tender&category=details&id=6269176
+
+### خرید لوله کاروگیت
+- نوع: استعلام
+- کارفرما: شهرداری جورقان استان همدان
+- استان: همدان
+- مهلت: 2026-12-21 (۳۰ آذر ۱۴۰۵)
+- انتشار: 2026-12-16 (۲۵ آذر ۱۴۰۵)
+- محصول: لوله کاروگیت
+- خلاصه: شهرداری جورقان در استان همدان برای خرید لوله کاروگیت استعلام داده است.
+- صفحه: https://neshagostar-pardis.github.io/tenders/1405/09/26/#t-7c8af027db
+- منبع: https://ariatender.net/%D8%A7%D8%B3%D8%AA%D8%B9%D9%84%D8%A7%D9%85-%D9%87%D8%A7/%D9%84%D9%88%D9%84%D9%87-%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D9%88-%D8%B4%DB%8C%D8%B1%D8%A2%D9%84%D8%A7%D8%AA/%D8%AE%D8%B1%DB%8C%D8%AF-%D9%84%D9%88%D9%84%D9%87-%DA%A9%D8%A7%D8%B1%D9%88%DA%AF%DB%8C%D8%AA-1797423151217، https://mozayedemonaghese.com/front/front/post/4/1868441/%D8%AE%D8%B1%DB%8C%D8%AF_%D9%84%D9%88%D9%84%D9%87_%DA%A9%D8%A7%D8%B1%D9%88%DA%AF%DB%8C%D8%AA/%D8%A7%D9%86%D9%88%D8%A7%D8%B9_%D9%84%D9%88%D9%84%D9%87_%D9%84%D9%86%D8%B3، https://irantender.net/user.php?section=tender&category=details&id=6270995
 
 ### اجرای لوله کاروگیت انتقال آب فاضلاب به میزان ۱۵۰ متر طول
 - نوع: استعلام
@@ -327,38 +432,6 @@ Summaries by Neshagostar Pardis; follow the source link for the official notice.
 - خلاصه: مهندسی، تأمین کالا و تجهیزات، ساخت و نصب و راه‌اندازی طرح ارتقاء تصفیه‌خانه فاضلاب بوشهر به روش EPC.
 - صفحه: https://neshagostar-pardis.github.io/tenders/1405/09/26/#t-4b6a658c91
 - منبع: https://www.hezarehinfo.net/tenders/nid11547481
-
-### استعلام اجرای شبکه فاضلاب سایت نهضت ملی مسکن سلفچگان
-- نوع: استعلام
-- کارفرما: شرکت آب و فاضلاب استان قم
-- استان: قم / قم
-- مهلت: 2026-12-21 (۳۰ آذر ۱۴۰۵)
-- انتشار: 2026-12-16 (۲۵ آذر ۱۴۰۵)
-- محصول: شبکه فاضلاب
-- خلاصه: شرکت آب و فاضلاب استان قم برای اجرای شبکه فاضلاب سایت نهضت ملی مسکن سلفچگان استعلام داده است.
-- صفحه: https://neshagostar-pardis.github.io/tenders/1405/09/26/#t-42b83acad1
-- منبع: https://mozayedemonaghese.com/front/front/post/4/1868063/%D8%A7%D8%AC%D8%B1%D8%A7%DB%8C_%D8%B4%D8%A8%DA%A9%D9%87_%D9%81%D8%A7%D8%B6%D9%84%D8%A7%D8%A8_%D8%B3%D8%A7%DB%8C%D8%AA_%D9%86%D9%87%D8%B6%D8%AA_%D9%85%D9%84%DB%8C_%D9%85%D8%B3%DA%A9%D9%86_%D8%B3%D9%84%D9%81%DA%86%DA%AF%D8%A7%D9%86/%D8%A2%D8%A8_%D9%88_%D9%81%D8%A7%D8%B6%D9%84%D8%A7%D8%A8، https://irantender.net/user.php?section=tender&category=details&id=6269790
-
-### مناقصه احداث و توسعه شبکه جمع آوری فاضلاب شهرستان خوی
-- نوع: مناقصه
-- استان: آذربایجان غربی
-- مهلت: 2026-12-21 (۳۰ آذر ۱۴۰۵)
-- انتشار: 2026-12-16 (۲۵ آذر ۱۴۰۵)
-- محصول: شبکه فاضلاب
-- خلاصه: احداث و توسعه شبکه جمع‌آوری فاضلاب شهرستان خوی.
-- صفحه: https://neshagostar-pardis.github.io/tenders/1405/09/26/#t-1b31b8c983
-- منبع: https://www.hezarehinfo.net/tenders/nid11545659
-
-### مناقصه عمومی همزمان با ارزیابی (یکپارچه) یک مرحله ای احداث شبکه فاضلاب سطح شهرستان خوی
-- نوع: مناقصه
-- کارفرما: شرکت آب و فاضلاب خوی در استان آذربایجان غربی
-- استان: آذربایجان غربی
-- مهلت: 2026-12-21 (۳۰ آذر ۱۴۰۵)
-- انتشار: 2026-12-16 (۲۵ آذر ۱۴۰۵)
-- محصول: شبکه فاضلاب
-- خلاصه: شرکت آب و فاضلاب خوی مناقصه یک‌مرحله‌ای احداث شبکه فاضلاب سطح شهرستان خوی را برگزار کرده است.
-- صفحه: https://neshagostar-pardis.github.io/tenders/1405/09/26/#t-78e58e7b77
-- منبع: https://www.hezarehinfo.net/tenders/nid11545177، https://mozayedemonaghese.com/front/front/post/2/1865565/%D8%B9%D9%85%D9%88%D9%85%DB%8C_%D9%87%D9%85%D8%B2%D9%85%D8%A7%D9%86_%D8%A8%D8%A7_%D8%A7%D8%B1%D8%B2%DB%8C%D8%A7%D8%A8%DB%8C_%DB%8C%DA%A9%D9%BE%D8%A7%D8%B1%DA%86%D9%87_%DB%8C%DA%A9_%D9%85%D8%B1%D8%AD%D9%84%D9%87_%D8%A7%DB%8C_%D8%A7%D8%AD%D8%AF%D8%A7%D8%AB_%D8%B4%D8%A8%DA%A9%D9%87_%D9%81%D8%A7%D8%B6%D9%84%D8%A7%D8%A8_%D8%B3%D8%B7%D8%AD_%D8%B4%D9%87%D8%B1%D8%B3%D8%AA%D8%A7%D9%86_%D8%AE%D9%88%DB%8C/%D9%BE%DB%8C%D9%85%D8%A7%D9%86%DA%A9%D8%A7%D8%B1%D8%A7%D9%86_%D8%A2%D8%A8_%D9%88_%D9%81%D8%A7%D8%B6%D9%84%D8%A7%D8%A8، https://irantender.net/user.php?section=tender&category=details&id=6271864
 
 ### اجرای عملیات لوله گذاری فاضلاب در نقاط پراکنده و باقیمانده ششبکه حمع آوری فاضلاب شهر خرمشهر
 - نوع: مناقصه
@@ -410,6 +483,38 @@ Summaries by Neshagostar Pardis; follow the source link for the official notice.
 - خلاصه: مناقصه احداث شبکه جمع‌آوری فاضلاب در استان بوشهر است. کارفرما در اطلاعات ذکر نشده است.
 - صفحه: https://neshagostar-pardis.github.io/tenders/1405/09/26/#t-1a3446c5e9
 - منبع: https://irantender.net/user.php?section=tender&category=details&id=6272031
+
+### استعلام اجرای شبکه فاضلاب سایت نهضت ملی مسکن سلفچگان
+- نوع: استعلام
+- کارفرما: شرکت آب و فاضلاب استان قم
+- استان: قم / قم
+- مهلت: 2026-12-21 (۳۰ آذر ۱۴۰۵)
+- انتشار: 2026-12-16 (۲۵ آذر ۱۴۰۵)
+- محصول: شبکه فاضلاب
+- خلاصه: شرکت آب و فاضلاب استان قم برای اجرای شبکه فاضلاب سایت نهضت ملی مسکن سلفچگان استعلام داده است.
+- صفحه: https://neshagostar-pardis.github.io/tenders/1405/09/26/#t-42b83acad1
+- منبع: https://mozayedemonaghese.com/front/front/post/4/1868063/%D8%A7%D8%AC%D8%B1%D8%A7%DB%8C_%D8%B4%D8%A8%DA%A9%D9%87_%D9%81%D8%A7%D8%B6%D9%84%D8%A7%D8%A8_%D8%B3%D8%A7%DB%8C%D8%AA_%D9%86%D9%87%D8%B6%D8%AA_%D9%85%D9%84%DB%8C_%D9%85%D8%B3%DA%A9%D9%86_%D8%B3%D9%84%D9%81%DA%86%DA%AF%D8%A7%D9%86/%D8%A2%D8%A8_%D9%88_%D9%81%D8%A7%D8%B6%D9%84%D8%A7%D8%A8، https://irantender.net/user.php?section=tender&category=details&id=6269790
+
+### مناقصه احداث و توسعه شبکه جمع آوری فاضلاب شهرستان خوی
+- نوع: مناقصه
+- استان: آذربایجان غربی
+- مهلت: 2026-12-21 (۳۰ آذر ۱۴۰۵)
+- انتشار: 2026-12-16 (۲۵ آذر ۱۴۰۵)
+- محصول: شبکه فاضلاب
+- خلاصه: احداث و توسعه شبکه جمع‌آوری فاضلاب شهرستان خوی.
+- صفحه: https://neshagostar-pardis.github.io/tenders/1405/09/26/#t-1b31b8c983
+- منبع: https://www.hezarehinfo.net/tenders/nid11545659
+
+### مناقصه عمومی همزمان با ارزیابی (یکپارچه) یک مرحله ای احداث شبکه فاضلاب سطح شهرستان خوی
+- نوع: مناقصه
+- کارفرما: شرکت آب و فاضلاب خوی در استان آذربایجان غربی
+- استان: آذربایجان غربی
+- مهلت: 2026-12-21 (۳۰ آذر ۱۴۰۵)
+- انتشار: 2026-12-16 (۲۵ آذر ۱۴۰۵)
+- محصول: شبکه فاضلاب
+- خلاصه: شرکت آب و فاضلاب خوی مناقصه یک‌مرحله‌ای احداث شبکه فاضلاب سطح شهرستان خوی را برگزار کرده است.
+- صفحه: https://neshagostar-pardis.github.io/tenders/1405/09/26/#t-78e58e7b77
+- منبع: https://www.hezarehinfo.net/tenders/nid11545177، https://mozayedemonaghese.com/front/front/post/2/1865565/%D8%B9%D9%85%D9%88%D9%85%DB%8C_%D9%87%D9%85%D8%B2%D9%85%D8%A7%D9%86_%D8%A8%D8%A7_%D8%A7%D8%B1%D8%B2%DB%8C%D8%A7%D8%A8%DB%8C_%DB%8C%DA%A9%D9%BE%D8%A7%D8%B1%DA%86%D9%87_%DB%8C%DA%A9_%D9%85%D8%B1%D8%AD%D9%84%D9%87_%D8%A7%DB%8C_%D8%A7%D8%AD%D8%AF%D8%A7%D8%AB_%D8%B4%D8%A8%DA%A9%D9%87_%D9%81%D8%A7%D8%B6%D9%84%D8%A7%D8%A8_%D8%B3%D8%B7%D8%AD_%D8%B4%D9%87%D8%B1%D8%B3%D8%AA%D8%A7%D9%86_%D8%AE%D9%88%DB%8C/%D9%BE%DB%8C%D9%85%D8%A7%D9%86%DA%A9%D8%A7%D8%B1%D8%A7%D9%86_%D8%A2%D8%A8_%D9%88_%D9%81%D8%A7%D8%B6%D9%84%D8%A7%D8%A8، https://irantender.net/user.php?section=tender&category=details&id=6271864
 
 ### مناقصه اجرای ساماندهی آب های سطحی (کاروگیت)
 - نوع: مناقصه
@@ -590,15 +695,6 @@ Summaries by Neshagostar Pardis; follow the source link for the official notice.
 - صفحه: https://neshagostar-pardis.github.io/tenders/1405/09/25/#t-9d8c048308
 - منبع: https://mozayedemonaghese.com/front/front/post/4/1863349/%D8%AE%D8%B1%DB%8C%D8%AF_%D8%AD%D9%85%D9%84_%D9%88_%D8%AA%D8%AD%D9%88%DB%8C%D9%84_%DA%A9%D8%A7%D8%A8%D9%84_%D8%AC%D9%87%D8%AA_%D8%A7%D8%B5%D9%84%D8%A7%D8%AD_%D8%A8%D8%B1%D9%82_%D8%B1%D8%B3%D8%A7%D9%86%DB%8C_%D8%B3%D8%A7%D8%AE%D8%AA%D9%85%D8%A7%D9%86_%D8%A7%D8%B3%DA%A9%D8%A7%D8%AF%D8%A7_%D9%85%D8%B1%DA%A9%D8%B2%DB%8C_%D8%AA%D8%B5%D9%81%DB%8C%D9%87_%D8%AE%D8%A7%D9%86%D9%87_%D9%81%D8%A7%D8%B6%D9%84%D8%A7%D8%A8_%D8%AC%D9%86%D9%88%D8%A8_%D8%AA%D9%87%D8%B1%D8%A7%D9%86/%D8%AF%DA%A9%D9%88%D8%B1%D8%A7%D8%B3%DB%8C%D9%88%D9%86_%D8%A7%D8%AF%D8%A7%D8%B1%DB%8C_%D9%88_%D8%AA%D8%AC%D8%A7%D8%B1%DB%8C
 
-### استعلام استعلام بهاء عملیات اجرای انشعاب فاضلاب شهرکهای صنعتی استان زنجان
-- نوع: استعلام
-- کارفرما: شرکت شهرک های صنعتی استان زنجان
-- استان: زنجان / زنجان
-- مهلت: 2026-12-21 (۳۰ آذر ۱۴۰۵)
-- محصول: شبکه فاضلاب
-- صفحه: https://neshagostar-pardis.github.io/tenders/1405/09/25/#t-9b0e0d6a6a
-- منبع: https://mozayedemonaghese.com/front/front/post/4/1865099/%D8%A7%D8%B3%D8%AA%D8%B9%D9%84%D8%A7%D9%85_%D8%A8%D9%87%D8%A7%D8%A1_%D8%B9%D9%85%D9%84%DB%8C%D8%A7%D8%AA_%D8%A7%D8%AC%D8%B1%D8%A7%DB%8C_%D8%A7%D9%86%D8%B4%D8%B9%D8%A7%D8%A8_%D9%81%D8%A7%D8%B6%D9%84%D8%A7%D8%A8_%D8%B4%D9%87%D8%B1%DA%A9%D9%87%D8%A7%DB%8C_%D8%B5%D9%86%D8%B9%D8%AA%DB%8C_%D8%A7%D8%B3%D8%AA%D8%A7%D9%86_%D8%B2%D9%86%D8%AC%D8%A7%D9%86/%D9%BE%DB%8C%D9%85%D8%A7%D9%86%DA%A9%D8%A7%D8%B1%D8%A7%D9%86_%D8%A2%D8%A8_%D9%88_%D9%81%D8%A7%D8%B6%D9%84%D8%A7%D8%A8
-
 ### مناقصه عمومی همزمان با ارزیابی (یکپارچه) یک مرحله ای بازسازی ۳۰۰ نقطه از شبکه جمع آوری و انشعاب فاضلاب شامل ۵۰۰ متر لوله گذاری به انضمام آدم رو، انشعاب و متعلقا
 - نوع: مناقصه
 - کارفرما: شرکت آب و فاضلاب منطقه یک شهر تهران
@@ -635,6 +731,15 @@ Summaries by Neshagostar Pardis; follow the source link for the official notice.
 - صفحه: https://neshagostar-pardis.github.io/tenders/1405/09/25/#t-3ad63a0013
 - منبع: https://mozayedemonaghese.com/front/front/post/4/1864105/%D8%B9%D9%85%D9%84%DB%8C%D8%A7%D8%AA_%D8%A7%D8%AC%D8%B1%D8%A7_%D9%88_%D9%86%D8%B5%D8%A8_%D8%A7%D9%86%D8%B4%D8%B9%D8%A7%D8%A8%D8%A7%D8%AA_%D9%81%D8%A7%D8%B6%D9%84%D8%A7%D8%A8_%D8%B4%D9%87%D8%B1_%D8%B4%D8%A7%D8%B2%D9%86%D8%AF_%D9%85%D9%87%D8%A7%D8%AC%D8%B1%D8%A7%D9%86_%D9%85%D8%A8%D9%84%D8%BA_%D8%A8%D8%B1%D8%A7%D9%88%D8%B1%D8%AF_4069500327_%D8%B1%DB%8C%D8%A7%D9%84/%D9%BE%DB%8C%D9%85%D8%A7%D9%86%DA%A9%D8%A7%D8%B1%D8%A7%D9%86_%D8%A2%D8%A8_%D9%88_%D9%81%D8%A7%D8%B6%D9%84%D8%A7%D8%A8
 
+### استعلام استعلام بهاء عملیات اجرای انشعاب فاضلاب شهرکهای صنعتی استان زنجان
+- نوع: استعلام
+- کارفرما: شرکت شهرک های صنعتی استان زنجان
+- استان: زنجان / زنجان
+- مهلت: 2026-12-21 (۳۰ آذر ۱۴۰۵)
+- محصول: شبکه فاضلاب
+- صفحه: https://neshagostar-pardis.github.io/tenders/1405/09/25/#t-9b0e0d6a6a
+- منبع: https://mozayedemonaghese.com/front/front/post/4/1865099/%D8%A7%D8%B3%D8%AA%D8%B9%D9%84%D8%A7%D9%85_%D8%A8%D9%87%D8%A7%D8%A1_%D8%B9%D9%85%D9%84%DB%8C%D8%A7%D8%AA_%D8%A7%D8%AC%D8%B1%D8%A7%DB%8C_%D8%A7%D9%86%D8%B4%D8%B9%D8%A7%D8%A8_%D9%81%D8%A7%D8%B6%D9%84%D8%A7%D8%A8_%D8%B4%D9%87%D8%B1%DA%A9%D9%87%D8%A7%DB%8C_%D8%B5%D9%86%D8%B9%D8%AA%DB%8C_%D8%A7%D8%B3%D8%AA%D8%A7%D9%86_%D8%B2%D9%86%D8%AC%D8%A7%D9%86/%D9%BE%DB%8C%D9%85%D8%A7%D9%86%DA%A9%D8%A7%D8%B1%D8%A7%D9%86_%D8%A2%D8%A8_%D9%88_%D9%81%D8%A7%D8%B6%D9%84%D8%A7%D8%A8
+
 ### مناقصه فراخوان ارزیابی کیفی اجرای شبکه جمع آوری فاضلاب خطوط اصلی شهر سوسنگرد
 - نوع: مناقصه
 - کارفرما: شرکت آب و فاضلاب استان خوزستان
@@ -662,43 +767,13 @@ Summaries by Neshagostar Pardis; follow the source link for the official notice.
 - صفحه: https://neshagostar-pardis.github.io/tenders/1405/09/25/#t-d4783878ba
 - منبع: https://mozayedemonaghese.com/front/front/post/4/1864076/%D8%B9%D9%85%D9%84%DB%8C%D8%A7%D8%AA_%D8%A8%D9%87%D8%B1%D9%87_%D8%A8%D8%B1%D8%AF%D8%A7%D8%B1%DB%8C_%D9%88_%D9%86%DA%AF%D9%87%D8%AF%D8%A7%D8%B1%DB%8C_%D8%A7%D8%B2_%D8%B4%D8%A8%DA%A9%D9%87_%D8%AC%D9%85%D8%B9_%D8%A2%D9%88%D8%B1%DB%8C_%D9%81%D8%A7%D8%B6%D9%84%D8%A7%D8%A8_%D8%B4%D9%87%D8%B1%D9%87%D8%A7%DB%8C_%D8%B4%D8%A7%D8%B2%D9%86%D8%AF_%D9%88_%D8%A2%D8%B3%D8%AA%D8%A7%D9%86%D9%87_%D9%85%D8%A8%D9%84%D8%BA_%D8%A8%D8%B1%D8%A7%D9%88%D8%B1%D8%AF_5574773070_%D8%B1%DB%8C%D8%A7%D9%84/%D9%BE%DB%8C%D9%85%D8%A7%D9%86%DA%A9%D8%A7%D8%B1%D8%A7%D9%86_%D8%A2%D8%A8_%D9%88_%D9%81%D8%A7%D8%B6%D9%84%D8%A7%D8%A8
 
-### مناقصه تکمیل خط انتقال فاضلاب زیبا شهر
-- نوع: مناقصه
-- استان: اصفهان
-- مهلت: 2027-01-03 (۱۳ دی ۱۴۰۵)
-- انتشار: 2026-12-14 (۲۳ آذر ۱۴۰۵)
-- محصول: خط انتقال فاضلاب
-- خلاصه: مناقصه برای تکمیل خط انتقال فاضلاب زیبا شهر در استان اصفهان.
-- صفحه: https://neshagostar-pardis.github.io/tenders/1405/09/24/#t-4c7be13d2e
-- منبع: https://www.hezarehinfo.net/tenders/nid11535827
-
-### مناقصه تکمیل شبکه فاضلاب
-- نوع: مناقصه
-- استان: خوزستان
-- مهلت: 2026-12-17 (۲۶ آذر ۱۴۰۵)
-- انتشار: 2026-12-14 (۲۳ آذر ۱۴۰۵)
-- محصول: شبکه فاضلاب
-- خلاصه: مناقصه برای تکمیل شبکه فاضلاب در استان خوزستان.
-- صفحه: https://neshagostar-pardis.github.io/tenders/1405/09/24/#t-0887b97b38
-- منبع: https://irantender.net/user.php?section=tender&category=details&id=6261960
-
-### مناقصه عملیات لوله گذاری هدایت آب های سطحی در منطقه ۹ شیراز
-- نوع: مناقصه
-- استان: فارس
-- مهلت: 2026-12-19 (۲۸ آذر ۱۴۰۵)
-- انتشار: 2026-12-14 (۲۳ آذر ۱۴۰۵)
-- محصول: لوله‌گذاری آب‌های سطحی
-- خلاصه: مناقصه برای عملیات لوله‌گذاری جهت هدایت آب‌های سطحی در منطقه ۹ شیراز.
-- صفحه: https://neshagostar-pardis.github.io/tenders/1405/09/24/#t-1bab5329e0
-- منبع: https://www.hezarehinfo.net/tenders/nid11535974
-
 ## قیمت پلی‌اتیلن در بورس کالا (تومان بر کیلوگرم)
 
 Average traded price per grade on the Iran Mercantile Exchange (ime.co.ir), as republished by iranzayeat.com; recorded daily here. Pages: https://neshagostar-pardis.github.io/hdpe/
 
 | کلاس | گرید | تاریخ | قیمت روز | ماه | میانگین ماه |
 |---|---|---|---:|---|---:|
-| PE100 | CRP100N | 2026-12-21 | 224,870 | 1405-09 | 227,170 |
+| PE100 | CRP100N | 2026-12-22 | 224,870 | 1405-09 | 227,170 |
 | PE100 | CRP100N |  |  | 1405-08 | 241,730 |
 | PE100 | CRP100N |  |  | 1405-07 | 213,920 |
 | PE100 | CRP100N |  |  | 1405-06 | 151,750 |
@@ -706,7 +781,7 @@ Average traded price per grade on the Iran Mercantile Exchange (ime.co.ir), as r
 | PE100 | CRP100N |  |  | 1405-04 | 157,250 |
 | PE100 | CRP100N |  |  | 1405-03 | 133,460 |
 | PE100 | CRP100N |  |  | 1405-02 | 120,570 |
-| PE80 | EX3 | 2026-12-21 | 214,600 | 1405-09 | 216,830 |
+| PE80 | EX3 | 2026-12-22 | 214,600 | 1405-09 | 216,830 |
 | PE80 | EX3 |  |  | 1405-08 | 230,280 |
 | PE80 | EX3 |  |  | 1405-07 | 202,060 |
 | PE80 | EX3 |  |  | 1405-06 | 144,670 |
