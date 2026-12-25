@@ -1,22 +1,23 @@
 # نشاگستر پردیس — داده‌های امروز
 
-Snapshot built 2026-12-24T08:15:43+03:30 (Asia/Tehran). Index of pages: https://neshagostar-pardis.github.io/llms.txt
+Snapshot built 2026-12-25T08:18:02+03:30 (Asia/Tehran). Index of pages: https://neshagostar-pardis.github.io/llms.txt
 
-## نرخ ارز آزاد (2026-12-24، ۱۴۰۵/۱۰/۰۳)
+## نرخ ارز آزاد (2026-12-25، ۱۴۰۵/۱۰/۰۴)
 
-Free-market rates in toman, fetched 2026-12-24T08:08:01+03:30. Pages: https://neshagostar-pardis.github.io/currency/
+Free-market rates in toman, fetched 2026-12-25T08:07:59+03:30. Pages: https://neshagostar-pardis.github.io/currency/
 
 | ارز | خرید (تومان) | فروش (تومان) |
 |---|---:|---:|
-| دلار آمریکا (USD) | 285,600 | 288,500 |
-| یورو (EUR) | 305,300 | 308,400 |
-| درهم امارات (AED) | 77,760 | 78,550 |
-| لیر ترکیه (TRY) | 5,500 | 5,670 |
+| دلار آمریکا (USD) | 288,800 | 291,700 |
+| یورو (EUR) | 309,100 | 312,200 |
+| درهم امارات (AED) | 78,630 | 79,420 |
+| لیر ترکیه (TRY) | 5,570 | 5,740 |
 
 ### دلار و یورو، ۱۴ روز اخیر (فروش، تومان)
 
 | تاریخ | USD | EUR |
 |---|---:|---:|
+| 2026-12-25 | 291,700 | 312,200 |
 | 2026-12-24 | 288,500 | 308,400 |
 | 2026-12-23 | 290,900 | 310,800 |
 | 2026-12-22 | 290,600 | 310,800 |
@@ -30,11 +31,20 @@ Free-market rates in toman, fetched 2026-12-24T08:08:01+03:30. Pages: https://ne
 | 2026-12-14 | 286,950 | 308,800 |
 | 2026-11-07 | 267,200 | 297,700 |
 | 2026-11-06 | 268,900 | 300,800 |
-| 2026-11-05 | 267,150 | 300,000 |
 
-## مناقصه‌ها و استعلام‌های ۷ روز اخیر (۴۱ مورد)
+## مناقصه‌ها و استعلام‌های ۷ روز اخیر (۴۰ مورد)
 
 Summaries by Neshagostar Pardis; follow the source link for the official notice. Archive: https://neshagostar-pardis.github.io/tenders/
+
+### استعلام بها مخزن پلی اتیلن سه لایه
+- نوع: مناقصه
+- استان: خراسان رضوی
+- مهلت: 2026-12-30 (۹ دی ۱۴۰۵)
+- انتشار: 2026-12-24 (۳ دی ۱۴۰۵)
+- محصول: مخزن پلی اتیلن، مخزن سه لایه
+- خلاصه: استعلام بها برای تامین مخزن پلی اتیلن سه لایه در استان خراسان رضوی است.
+- صفحه: https://neshagostar-pardis.github.io/tenders/1405/10/04/#t-e6bb6f275d
+- منبع: https://irantender.net/user.php?section=tender&category=details&id=6287699
 
 ### مناقصه اجرای کلکتور اصلی فاضلاب ۶۰۰ میلیمتر اسلام آباد غربی و خیابان های شهید صابر،لقمان و خط انتقال فاضلاب تحت فشار خیابان شریعتی
 - نوع: مناقصه
@@ -234,16 +244,6 @@ Summaries by Neshagostar Pardis; follow the source link for the official notice.
 - صفحه: https://neshagostar-pardis.github.io/tenders/1405/09/30/#t-ca11a0cd3d
 - منبع: https://ariatender.net/%D8%A7%D8%B3%D8%AA%D8%B9%D9%84%D8%A7%D9%85-%D9%87%D8%A7/%D8%B3%D8%A7%D8%AE%D8%AA%D9%85%D8%A7%D9%86-%D9%88-%D8%A7%D8%A8%D9%86%DB%8C%D9%87/%D8%A7%D8%AD%D8%AF%D8%A7%D8%AB-%D8%B3%D9%BE%D8%AA%DB%8C%DA%A9-%D8%AA%D8%A7%D9%86%DA%A9-%D8%A7%D9%86%D8%A8%D8%A7%D8%B1-%D9%86%D9%81%D8%AA-%D8%AE%D8%B1%D9%85-%D8%A2%D8%A8%D8%A7%D8%AF-1797771999582، https://mozayedemonaghese.com/front/front/post/4/1877006/%D8%A7%D8%AD%D8%AF%D8%A7%D8%AB_%D8%B3%D9%BE%D8%AA%DB%8C%DA%A9_%D8%AA%D8%A7%D9%86%DA%A9_%D8%A7%D9%86%D8%A8%D8%A7%D8%B1_%D9%86%D9%81%D8%AA_%D8%AE%D8%B1%D9%85_%D8%A2%D8%A8%D8%A7%D8%AF/%D8%AA%D9%88%D9%84%DB%8C%D8%AF%DA%A9%D9%86%D9%86%D8%AF%D9%87_%D8%A7%D9%86%D9%88%D8%A7%D8%B9_%D9%85%D8%AE%D8%A7%D8%B2%D9%86، https://irantender.net/user.php?section=tender&category=details&id=6279378
 
-### مناقصه عملیات اجرایی فاز سوم احداث کانال دفع آب های سطحی امیدیه سفلی در شهر امیدیه
-- نوع: مناقصه
-- استان: خوزستان
-- مهلت: 2026-12-24 (۳ دی ۱۴۰۵)
-- انتشار: 2026-12-20 (۲۹ آذر ۱۴۰۵)
-- محصول: کانال آب های سطحی
-- خلاصه: مناقصه عملیات اجرایی فاز سوم احداث کانال دفع آب های سطحی امیدیه سفلی در شهر امیدیه، خوزستان.
-- صفحه: https://neshagostar-pardis.github.io/tenders/1405/09/30/#t-e0480b29c0
-- منبع: https://www.hezarehinfo.net/tenders/nid11560582
-
 ### مناقصه اصلاح شبکه فاضلاب
 - نوع: مناقصه
 - استان: اصفهان
@@ -307,6 +307,16 @@ Summaries by Neshagostar Pardis; follow the source link for the official notice.
 - صفحه: https://neshagostar-pardis.github.io/tenders/1405/09/30/#t-e79c64505f
 - منبع: https://www.hezarehinfo.net/tenders/nid11558772
 
+### مناقصه عملیات اجرایی فاز سوم احداث کانال دفع آب های سطحی امیدیه سفلی در شهر امیدیه
+- نوع: مناقصه
+- استان: خوزستان
+- مهلت: 2026-12-24 (۳ دی ۱۴۰۵)
+- انتشار: 2026-12-20 (۲۹ آذر ۱۴۰۵)
+- محصول: کانال آب های سطحی
+- خلاصه: مناقصه عملیات اجرایی فاز سوم احداث کانال دفع آب های سطحی امیدیه سفلی در شهر امیدیه، خوزستان.
+- صفحه: https://neshagostar-pardis.github.io/tenders/1405/09/30/#t-e0480b29c0
+- منبع: https://www.hezarehinfo.net/tenders/nid11560582
+
 ### استعلام نصب انشعاب فاضلاب(۵۰فقره) شهر قوچان بطور کامل بصورت تکی همراه باآسفالت شکافی با کاتر و لوله گذاری وحمل خاک مازادو پرکاری و آبگیری
 - نوع: استعلام
 - کارفرما: شرکت آب و فاضلاب استان خراسان رضوی
@@ -349,16 +359,6 @@ Summaries by Neshagostar Pardis; follow the source link for the official notice.
 - خلاصه: شهرداری منطقه یک آبادان لوله کاروگیت و لوله پلی‌اتیلن را طبق مشخصات و تعداد پیوست استعلام کرده است.
 - صفحه: https://neshagostar-pardis.github.io/tenders/1405/09/29/#t-48d89b279e
 - منبع: https://ariatender.net/%D8%A7%D8%B3%D8%AA%D8%B9%D9%84%D8%A7%D9%85-%D9%87%D8%A7/%D9%84%D9%88%D9%84%D9%87-%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D9%88-%D8%B4%DB%8C%D8%B1%D8%A2%D9%84%D8%A7%D8%AA/%D9%84%D9%88%D9%84%D9%87-%DA%A9%D8%A7%D8%B1%D9%88%DA%AF%DB%8C%D8%AA-%D9%88-%D9%84%D9%88%D9%84%D9%87-%D9%BE%D9%84%DB%8C-%D8%A7%D8%AA%DB%8C%D9%84%D9%86-%D8%B7%D8%A8%D9%82-%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%D9%88-%D8%AA%D8%B9%D8%AF%D8%A7%D8%AF-%D9%BE%DB%8C%D9%88%D8%B3%D8%AA%DB%8C--1797668615227، https://mozayedemonaghese.com/front/front/post/4/1871290/%D9%84%D9%88%D9%84%D9%87_%DA%A9%D8%A7%D8%B1%D9%88%DA%AF%DB%8C%D8%AA_%D9%88_%D9%84%D9%88%D9%84%D9%87_%D9%BE%D9%84%DB%8C_%D8%A7%D8%AA%DB%8C%D9%84%D9%86_%D8%B7%D8%A8%D9%82_%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA_%D9%88_%D8%AA%D8%B9%D8%AF%D8%A7%D8%AF_%D9%BE%DB%8C%D9%88%D8%B3%D8%AA%DB%8C/%D9%84%D9%88%D9%84%D9%87_%D9%88_%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA، https://irantender.net/user.php?section=tender&category=details&id=6274249
-
-### مناقصه واگذاری طرح ارتقاء و راه اندازی تصفیه خانه فاضلاب بوشهر به روش EPC
-- نوع: مناقصه
-- استان: بوشهر
-- مهلت: 2026-12-24 (۳ دی ۱۴۰۵)
-- انتشار: 2026-12-19 (۲۸ آذر ۱۴۰۵)
-- محصول: تصفیه‌خانه فاضلاب
-- خلاصه: واگذاری طرح ارتقاء و راه‌اندازی تصفیه‌خانه فاضلاب بوشهر به روش EPC.
-- صفحه: https://neshagostar-pardis.github.io/tenders/1405/09/29/#t-b2af52463c
-- منبع: https://www.hezarehinfo.net/tenders/nid11553522
 
 ### توسعه و اصلاح شبکه جمع آوری فاضلاب منطقه شش
 - نوع: مناقصه
@@ -431,6 +431,16 @@ Summaries by Neshagostar Pardis; follow the source link for the official notice.
 - صفحه: https://neshagostar-pardis.github.io/tenders/1405/09/29/#t-a989d7a031
 - منبع: https://irantender.net/user.php?section=tender&category=details&id=6276755
 
+### مناقصه واگذاری طرح ارتقاء و راه اندازی تصفیه خانه فاضلاب بوشهر به روش EPC
+- نوع: مناقصه
+- استان: بوشهر
+- مهلت: 2026-12-24 (۳ دی ۱۴۰۵)
+- انتشار: 2026-12-19 (۲۸ آذر ۱۴۰۵)
+- محصول: تصفیه‌خانه فاضلاب
+- خلاصه: واگذاری طرح ارتقاء و راه‌اندازی تصفیه‌خانه فاضلاب بوشهر به روش EPC.
+- صفحه: https://neshagostar-pardis.github.io/tenders/1405/09/29/#t-b2af52463c
+- منبع: https://www.hezarehinfo.net/tenders/nid11553522
+
 ### استعلام استعلام قیمت احداث کانال بتنی هدایت سیلاب بخش مجاور و بعد از تصفیه خانه فاضلاب شهرک صنعتی کنارک
 - نوع: استعلام
 - کارفرما: شرکت شهرک های صنعتی استان سیستان و بلوچستان
@@ -441,33 +451,13 @@ Summaries by Neshagostar Pardis; follow the source link for the official notice.
 - صفحه: https://neshagostar-pardis.github.io/tenders/1405/09/29/#t-78d224bf82
 - منبع: https://mozayedemonaghese.com/front/front/post/4/1872824/%D8%A7%D8%B3%D8%AA%D8%B9%D9%84%D8%A7%D9%85_%D9%82%DB%8C%D9%85%D8%AA_%D8%A7%D8%AD%D8%AF%D8%A7%D8%AB_%DA%A9%D8%A7%D9%86%D8%A7%D9%84_%D8%A8%D8%AA%D9%86%DB%8C_%D9%87%D8%AF%D8%A7%DB%8C%D8%AA_%D8%B3%DB%8C%D9%84%D8%A7%D8%A8_%D8%A8%D8%AE%D8%B4_%D9%85%D8%AC%D8%A7%D9%88%D8%B1_%D9%88_%D8%A8%D8%B9%D8%AF_%D8%A7%D8%B2_%D8%AA%D8%B5%D9%81%DB%8C%D9%87_%D8%AE%D8%A7%D9%86%D9%87_%D9%81%D8%A7%D8%B6%D9%84%D8%A7%D8%A8_%D8%B4%D9%87%D8%B1%DA%A9_%D8%B5%D9%86%D8%B9%D8%AA%DB%8C_%DA%A9%D9%86%D8%A7%D8%B1%DA%A9/%D8%AA%D8%B5%D9%81%DB%8C%D9%87_%D8%A2%D8%A8_%D8%AE%D8%A7%D9%86%DA%AF%DB%8C_%D9%88_%D8%B5%D9%86%D8%B9%D8%AA%DB%8C
 
-### استعلام بها خرید لوله های سیستم فاضلاب و اتصالات از جنس پلی
-- نوع: استعلام
-- استان: چهار محال و بختیاری
-- مهلت: 2026-12-22 (۱ دی ۱۴۰۵)
-- انتشار: 2026-12-17 (۲۶ آذر ۱۴۰۵)
-- محصول: لوله فاضلاب پلی اتیلن، اتصالات فاضلاب
-- خلاصه: استعلام بها برای خرید لوله‌های سیستم فاضلاب و اتصالات از جنس پلی (عنوان ناقص است) در استان چهارمحال و بختیاری. کاربرد فاضلابی آن به محصولات شرکت نزدیک است.
-- صفحه: https://neshagostar-pardis.github.io/tenders/1405/09/27/#t-8b509ccc8f
-- منبع: https://irantender.net/user.php?section=tender&category=details&id=6273459
-
-### مناقصه ۱-اجرای ساماندهی آبهای سطحی ۲-ادامه ساخت و تکمیل نماد ۳-روکش آسفالت
-- نوع: مناقصه
-- استان: تهران
-- مهلت: 2026-12-26 (۵ دی ۱۴۰۵)
-- انتشار: 2026-12-15 (۲۴ آذر ۱۴۰۵)
-- محصول: ساماندهی آب‌های سطحی
-- خلاصه: مناقصه‌ای در تهران برای اجرای ساماندهی آب‌های سطحی، ادامه ساخت و تکمیل نماد و روکش آسفالت. بخش آب‌های سطحی به محصولات شرکت مربوط می‌شود.
-- صفحه: https://neshagostar-pardis.github.io/tenders/1405/09/27/#t-b9f6e7a25c
-- منبع: https://irantender.net/user.php?section=tender&category=details&id=6272904
-
 ## قیمت پلی‌اتیلن در بورس کالا (تومان بر کیلوگرم)
 
 Average traded price per grade on the Iran Mercantile Exchange (ime.co.ir), as republished by iranzayeat.com; recorded daily here. Pages: https://neshagostar-pardis.github.io/hdpe/
 
 | کلاس | گرید | تاریخ | قیمت روز | ماه | میانگین ماه |
 |---|---|---|---:|---|---:|
-| PE100 | CRP100N | 2026-12-24 | 224,870 | 1405-09 | 227,170 |
+| PE100 | CRP100N | 2026-12-25 | 224,870 | 1405-09 | 227,170 |
 | PE100 | CRP100N |  |  | 1405-08 | 241,730 |
 | PE100 | CRP100N |  |  | 1405-07 | 213,920 |
 | PE100 | CRP100N |  |  | 1405-06 | 151,750 |
@@ -475,7 +465,7 @@ Average traded price per grade on the Iran Mercantile Exchange (ime.co.ir), as r
 | PE100 | CRP100N |  |  | 1405-04 | 157,250 |
 | PE100 | CRP100N |  |  | 1405-03 | 133,460 |
 | PE100 | CRP100N |  |  | 1405-02 | 120,570 |
-| PE80 | EX3 | 2026-12-24 | 214,600 | 1405-09 | 216,830 |
+| PE80 | EX3 | 2026-12-25 | 214,600 | 1405-09 | 216,830 |
 | PE80 | EX3 |  |  | 1405-08 | 230,280 |
 | PE80 | EX3 |  |  | 1405-07 | 202,060 |
 | PE80 | EX3 |  |  | 1405-06 | 144,670 |
