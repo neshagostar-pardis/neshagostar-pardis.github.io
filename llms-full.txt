@@ -1,22 +1,23 @@
 # نشاگستر پردیس — داده‌های امروز
 
-Snapshot built 2026-12-31T08:18:50+03:30 (Asia/Tehran). Index of pages: https://neshagostar-pardis.github.io/llms.txt
+Snapshot built 2027-01-01T00:41:02+03:30 (Asia/Tehran). Index of pages: https://neshagostar-pardis.github.io/llms.txt
 
-## نرخ ارز آزاد (2026-12-31، ۱۴۰۵/۱۰/۱۰)
+## نرخ ارز آزاد (2027-01-01، ۱۴۰۵/۱۰/۱۱)
 
-Free-market rates in toman, fetched 2026-12-31T08:07:42+03:30. Pages: https://neshagostar-pardis.github.io/currency/
+Free-market rates in toman, fetched 2027-01-01T00:30:34+03:30. Pages: https://neshagostar-pardis.github.io/currency/
 
 | ارز | خرید (تومان) | فروش (تومان) |
 |---|---:|---:|
-| دلار آمریکا (USD) | 293,150 | 296,100 |
-| یورو (EUR) | 310,600 | 313,700 |
-| درهم امارات (AED) | 79,810 | 80,620 |
-| لیر ترکیه (TRY) | 5,630 | 5,800 |
+| دلار آمریکا (USD) | 295,600 | 298,600 |
+| یورو (EUR) | 311,700 | 314,800 |
+| درهم امارات (AED) | 80,490 | 81,300 |
+| لیر ترکیه (TRY) | 5,670 | 5,850 |
 
 ### دلار و یورو، ۱۴ روز اخیر (فروش، تومان)
 
 | تاریخ | USD | EUR |
 |---|---:|---:|
+| 2027-01-01 | 298,600 | 314,800 |
 | 2026-12-31 | 296,100 | 313,700 |
 | 2026-12-30 | 293,100 | 311,500 |
 | 2026-12-29 | 292,700 | 312,300 |
@@ -30,11 +31,50 @@ Free-market rates in toman, fetched 2026-12-31T08:07:42+03:30. Pages: https://ne
 | 2026-12-21 | 291,500 | 311,300 |
 | 2026-12-20 | 289,900 | 309,200 |
 | 2026-12-19 | 291,500 | 311,000 |
-| 2026-12-18 | 288,900 | 309,900 |
 
-## مناقصه‌ها و استعلام‌های ۷ روز اخیر (۵۸ مورد)
+## مناقصه‌ها و استعلام‌های ۷ روز اخیر (۶۱ مورد)
 
 Summaries by Neshagostar Pardis; follow the source link for the official notice. Archive: https://neshagostar-pardis.github.io/tenders/
+
+### درخواست خرید مخزن پلی اتیلن ۳۰۰۰ لیتری عمودی
+- نوع: استعلام
+- استان: تهران
+- مهلت: 2027-01-01 (۱۱ دی ۱۴۰۵)
+- انتشار: 2026-12-31 (۱۰ دی ۱۴۰۵)
+- محصول: مخزن پلی اتیلن، مخزن عمودی
+- خلاصه: درخواست خرید یک مخزن پلی اتیلن عمودی ۳۰۰۰ لیتری در تهران.
+- صفحه: https://neshagostar-pardis.github.io/tenders/1405/10/11/#t-e0d6965722
+- منبع: https://ariatender.net/%D8%A7%D8%B3%D8%AA%D8%B9%D9%84%D8%A7%D9%85-%D9%87%D8%A7/%D9%81%D9%84%D8%B2%D8%A7%D8%AA-%D9%88-%D8%B3%D8%A7%D8%B2%D9%87-%D9%87%D8%A7%DB%8C-%D9%81%D9%84%D8%B2%DB%8C/%D8%AF%D8%B1%D8%AE%D9%88%D8%A7%D8%B3%D8%AA-%D8%AE%D8%B1%DB%8C%D8%AF-%D9%85%D8%AE%D8%B2%D9%86-%D9%BE%D9%84%DB%8C-%D8%A7%D8%AA%DB%8C%D9%84%D9%86-3000-%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%D8%B9%D9%85%D9%88%D8%AF%DB%8C، https://irantender.net/user.php?section=tender&category=details&id=6310241
+
+### مناقصه عمومی یک مرحله ای فاز دوم اصلاح شبکه جمع آوری ودفع آبهای سطح شهر قاهان
+- نوع: مناقصه
+- استان: قم
+- مهلت: 2027-01-03 (۱۳ دی ۱۴۰۵)
+- انتشار: 2026-12-31 (۱۰ دی ۱۴۰۵)
+- محصول: شبکه آب‌های سطحی
+- خلاصه: مناقصه عمومی یک مرحله ای برای فاز دوم اصلاح شبکه جمع آوری و دفع آب‌های سطحی شهر قاهان در استان قم.
+- صفحه: https://neshagostar-pardis.github.io/tenders/1405/10/11/#t-4acd905ac1
+- منبع: https://www.hezarehinfo.net/tenders/nid11597722
+
+### مناقصه احداث خط انتقال فاضلاب شهرک
+- نوع: مناقصه
+- استان: خوزستان
+- مهلت: 2027-01-04 (۱۴ دی ۱۴۰۵)
+- انتشار: 2026-12-31 (۱۰ دی ۱۴۰۵)
+- محصول: خط انتقال فاضلاب
+- خلاصه: احداث خط انتقال فاضلاب یک شهرک در استان خوزستان.
+- صفحه: https://neshagostar-pardis.github.io/tenders/1405/10/11/#t-124c396b45
+- منبع: https://www.hezarehinfo.net/tenders/nid11598628
+
+### مناقصه اجرای شبکه اصلی جمع آوری فاضلاب
+- نوع: مناقصه
+- استان: اصفهان
+- مهلت: 2027-01-05 (۱۵ دی ۱۴۰۵)
+- انتشار: 2026-12-30 (۹ دی ۱۴۰۵)
+- محصول: شبکه جمع آوری فاضلاب
+- خلاصه: اجرای شبکه اصلی جمع آوری فاضلاب در استان اصفهان.
+- صفحه: https://neshagostar-pardis.github.io/tenders/1405/10/11/#t-a1c1656774
+- منبع: https://irantender.net/user.php?section=tender&category=details&id=6309740
 
 ### مناقصه عمومی همزمان با ارزیابی (یکپارچه) یک مرحله ای اجرای وصلی های خط انتقال فاضلاب پردیسان ۱۴۰۵/۷۰۰/۱۶۶۶
 - نوع: مناقصه
@@ -173,17 +213,6 @@ Summaries by Neshagostar Pardis; follow the source link for the official notice.
 - صفحه: https://neshagostar-pardis.github.io/tenders/1405/10/09/#t-66ab49bf3d
 - منبع: https://ariatender.net/%D8%A7%D8%B3%D8%AA%D8%B9%D9%84%D8%A7%D9%85-%D9%87%D8%A7/%D9%84%D9%88%D9%84%D9%87-%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D9%88-%D8%B4%DB%8C%D8%B1%D8%A2%D9%84%D8%A7%D8%AA/%D8%AE%D8%B1%DB%8C%D8%AF-%D9%84%D9%88%D9%84%D9%87-%DA%A9%D8%A7%D8%B1%D9%88%DA%AF%DB%8C%D8%AA-%D8%B7%D8%A8%D9%82-%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%D9%BE%DB%8C%D9%88%D8%B3%D8%AA-%D9%BE%D8%B1%D8%AF%D8%A7%D8%AE%D8%AA-%D8%A7%D8%B2-%D9%85%D8%AD%D9%84-%D8%A7%D8%B9%D8%AA%D8%A8%D8%A7%D8%B1%D8%A7%D8%AA-%D8%B9%D9%85%D8%B1%D8%A7%D9%86%DB%8C-%D9%88-%D8%A8%D8%B5%D9%88%D8%B1%D8%AA-%D9%86%D9%82%D8%AF-%D9%85%DB%8C-، https://mozayedemonaghese.com/front/front/post/4/1901677/%D8%AE%D8%B1%DB%8C%D8%AF_%D9%84%D9%88%D9%84%D9%87_%DA%A9%D8%A7%D8%B1%D9%88%DA%AF%DB%8C%D8%AA_%D8%B7%D8%A8%D9%82_%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA_%D9%BE%DB%8C%D9%88%D8%B3%D8%AA_%D9%BE%D8%B1%D8%AF%D8%A7%D8%AE%D8%AA_%D8%A7%D8%B2_%D9%85%D8%AD%D9%84_%D8%A7%D8%B9%D8%AA%D8%A8%D8%A7%D8%B1%D8%A7%D8%AA_%D8%B9%D9%85%D8%B1%D8%A7%D9%86%DB%8C_%D9%88_%D8%A8%D8%B5%D9%88%D8%B1%D8%AA_%D9%86%D9%82%D8%AF_%D9%85%DB%8C_%D8%A8%D8%A7%D8%B4%D8%AF/%DA%AF%D8%A7%D9%84%D9%88%D8%A7%D9%86%DB%8C%D8%B2%D9%87_%D9%88_%D9%85%D8%AA%D8%B9%D9%84%D9%82%D8%A7%D8%AA، https://irantender.net/user.php?section=tender&category=details&id=6302689
 
-### یک عدد مخزن پلی اتیلن ۱۰۰۰ لیتر.پمپ آب بشقاب ۲اسب.تست کنترل.لوله آذین طبق فرم و طرح و نظر کارفرما
-- نوع: استعلام
-- کارفرما: بیمارستان دکتر غرضی ملایر
-- استان: همدان
-- مهلت: 2026-12-31 (۱۰ دی ۱۴۰۵)
-- انتشار: 2026-12-29 (۸ دی ۱۴۰۵)
-- محصول: مخزن پلی اتیلن
-- خلاصه: بیمارستان دکتر غرضی ملایر یک مخزن پلی اتیلن ۱۰۰۰ لیتری را همراه با پمپ آب و لوله آذین استعلام کرده است.
-- صفحه: https://neshagostar-pardis.github.io/tenders/1405/10/09/#t-51dba32b0a
-- منبع: https://ariatender.net/%D8%A7%D8%B3%D8%AA%D8%B9%D9%84%D8%A7%D9%85-%D9%87%D8%A7/%D9%81%D9%84%D8%B2%D8%A7%D8%AA-%D9%88-%D8%B3%D8%A7%D8%B2%D9%87-%D9%87%D8%A7%DB%8C-%D9%81%D9%84%D8%B2%DB%8C/%DB%8C%DA%A9-%D8%B9%D8%AF%D8%AF-%D9%85%D8%AE%D8%B2%D9%86-%D9%BE%D9%84%DB%8C-%D8%A7%D8%AA%DB%8C%D9%84%D9%86-1000-%D9%84%DB%8C%D8%AA%D8%B1%D9%BE%D9%85%D9%BE-%D8%A2%D8%A8-%D8%A8%D8%B4%D9%82%D8%A7%D8%A8-2%D8%A7%D8%B3%D8%A8%D8%AA%D8%B3%D8%AA-%DA%A9%D9%86%D8%AA%D8%B1%D9%84%D9%84%D9%88%D9%84%D9%87-%D8%A2%D8%B0%DB%8C%D9%86-%D8%B7%D8%A8%D9%82-%D9%81%D8%B1%D9%85-%D9%88-%D8%B7%D8%B1%D8%AD، https://mozayedemonaghese.com/front/front/post/4/1902342/%DB%8C%DA%A9_%D8%B9%D8%AF%D8%AF_%D9%85%D8%AE%D8%B2%D9%86_%D9%BE%D9%84%DB%8C_%D8%A7%D8%AA%DB%8C%D9%84%D9%86_1000_%D9%84%DB%8C%D8%AA%D8%B1%D9%BE%D9%85%D9%BE_%D8%A2%D8%A8_%D8%A8%D8%B4%D9%82%D8%A7%D8%A8_2%D8%A7%D8%B3%D8%A8%D8%AA%D8%B3%D8%AA_%DA%A9%D9%86%D8%AA%D8%B1%D9%84%D9%84%D9%88%D9%84%D9%87_%D8%A2%D8%B0%DB%8C%D9%86_%D8%B7%D8%A8%D9%82_%D9%81%D8%B1%D9%85_%D9%88_%D8%B7%D8%B1%D8%AD_%D9%88_%D9%86%D8%B8%D8%B1_%DA%A9%D8%A7%D8%B1%D9%81%D8%B1%D9%85%D8%A7/%D9%BE%D9%84%DB%8C_%D8%A7%D8%AA%DB%8C%D9%84%D9%86، https://irantender.net/user.php?section=tender&category=details&id=6302705
-
 ### لوله فاضلابی دوجداره کوپلردار(کاروگیت)SN8 – همراه با اورینگ -سایز ۴۰۰ (۱۰۰۲ متر -۱۶۷شاخه) تمامی طول لوله ها هم قطر باشد
 - نوع: استعلام
 - کارفرما: شرکت آب و برق و تاسیسات قشم
@@ -225,6 +254,17 @@ Summaries by Neshagostar Pardis; follow the source link for the official notice.
 - خلاصه: استعلام خرید مخزن پلی اتیلن ۵۰۰ لیتری عمودی سه لایه در تهران.
 - صفحه: https://neshagostar-pardis.github.io/tenders/1405/10/09/#t-766d2d9101
 - منبع: https://ariatender.net/%D8%A7%D8%B3%D8%AA%D8%B9%D9%84%D8%A7%D9%85-%D9%87%D8%A7/%D9%81%D9%84%D8%B2%D8%A7%D8%AA-%D9%88-%D8%B3%D8%A7%D8%B2%D9%87-%D9%87%D8%A7%DB%8C-%D9%81%D9%84%D8%B2%DB%8C/%D9%85%D8%AE%D8%B2%D9%86-%D9%BE%D9%84%DB%8C-%D8%A7%D8%AA%DB%8C%D9%84%D9%86-500%D9%84%DB%8C%D8%AA%D8%B1%DB%8C-%D8%B9%D9%85%D9%88%D8%AF%DB%8C-%D8%B3%D9%87-%D9%84%D8%A7%DB%8C%D9%87، https://irantender.net/user.php?section=tender&category=details&id=6304481
+
+### یک عدد مخزن پلی اتیلن ۱۰۰۰ لیتر.پمپ آب بشقاب ۲اسب.تست کنترل.لوله آذین طبق فرم و طرح و نظر کارفرما
+- نوع: استعلام
+- کارفرما: بیمارستان دکتر غرضی ملایر
+- استان: همدان
+- مهلت: 2026-12-31 (۱۰ دی ۱۴۰۵)
+- انتشار: 2026-12-29 (۸ دی ۱۴۰۵)
+- محصول: مخزن پلی اتیلن
+- خلاصه: بیمارستان دکتر غرضی ملایر یک مخزن پلی اتیلن ۱۰۰۰ لیتری را همراه با پمپ آب و لوله آذین استعلام کرده است.
+- صفحه: https://neshagostar-pardis.github.io/tenders/1405/10/09/#t-51dba32b0a
+- منبع: https://ariatender.net/%D8%A7%D8%B3%D8%AA%D8%B9%D9%84%D8%A7%D9%85-%D9%87%D8%A7/%D9%81%D9%84%D8%B2%D8%A7%D8%AA-%D9%88-%D8%B3%D8%A7%D8%B2%D9%87-%D9%87%D8%A7%DB%8C-%D9%81%D9%84%D8%B2%DB%8C/%DB%8C%DA%A9-%D8%B9%D8%AF%D8%AF-%D9%85%D8%AE%D8%B2%D9%86-%D9%BE%D9%84%DB%8C-%D8%A7%D8%AA%DB%8C%D9%84%D9%86-1000-%D9%84%DB%8C%D8%AA%D8%B1%D9%BE%D9%85%D9%BE-%D8%A2%D8%A8-%D8%A8%D8%B4%D9%82%D8%A7%D8%A8-2%D8%A7%D8%B3%D8%A8%D8%AA%D8%B3%D8%AA-%DA%A9%D9%86%D8%AA%D8%B1%D9%84%D9%84%D9%88%D9%84%D9%87-%D8%A2%D8%B0%DB%8C%D9%86-%D8%B7%D8%A8%D9%82-%D9%81%D8%B1%D9%85-%D9%88-%D8%B7%D8%B1%D8%AD، https://mozayedemonaghese.com/front/front/post/4/1902342/%DB%8C%DA%A9_%D8%B9%D8%AF%D8%AF_%D9%85%D8%AE%D8%B2%D9%86_%D9%BE%D9%84%DB%8C_%D8%A7%D8%AA%DB%8C%D9%84%D9%86_1000_%D9%84%DB%8C%D8%AA%D8%B1%D9%BE%D9%85%D9%BE_%D8%A2%D8%A8_%D8%A8%D8%B4%D9%82%D8%A7%D8%A8_2%D8%A7%D8%B3%D8%A8%D8%AA%D8%B3%D8%AA_%DA%A9%D9%86%D8%AA%D8%B1%D9%84%D9%84%D9%88%D9%84%D9%87_%D8%A2%D8%B0%DB%8C%D9%86_%D8%B7%D8%A8%D9%82_%D9%81%D8%B1%D9%85_%D9%88_%D8%B7%D8%B1%D8%AD_%D9%88_%D9%86%D8%B8%D8%B1_%DA%A9%D8%A7%D8%B1%D9%81%D8%B1%D9%85%D8%A7/%D9%BE%D9%84%DB%8C_%D8%A7%D8%AA%DB%8C%D9%84%D9%86، https://irantender.net/user.php?section=tender&category=details&id=6302705
 
 ### مناقصه عمومی همزمان با ارزیابی (یکپارچه) یک مرحله ای تهیه لوله و اجرای شبکه آب و فاضلاب ضلع شرقی ورودی ۲ اشتهارد
 - نوع: مناقصه
@@ -360,16 +400,6 @@ Summaries by Neshagostar Pardis; follow the source link for the official notice.
 - صفحه: https://neshagostar-pardis.github.io/tenders/1405/10/08/#t-c183e5f13c
 - منبع: https://www.hezarehinfo.net/tenders/nid11583167
 
-### مناقصه احداث ایستگاه پمپاژ و احیای شبکه جمع آوری فاضلاب نواحی توانبخشی و گلسار رشت
-- نوع: مناقصه
-- استان: گیلان
-- مهلت: 2026-12-31 (۱۰ دی ۱۴۰۵)
-- انتشار: 2026-12-28 (۷ دی ۱۴۰۵)
-- محصول: شبکه جمع‌آوری فاضلاب، ایستگاه پمپاژ
-- خلاصه: مناقصه احداث ایستگاه پمپاژ و احیای شبکه جمع‌آوری فاضلاب نواحی توانبخشی و گلسار در رشت.
-- صفحه: https://neshagostar-pardis.github.io/tenders/1405/10/08/#t-2fe8c468ad
-- منبع: https://www.hezarehinfo.net/tenders/nid11582547
-
 ### مناقصه عمومی یک مرحله ای اصلاح شبکه جمع آوری فاضلاب شهر پیرانشهر
 - نوع: مناقصه
 - کارفرما: شرکت آب و فاضلاب استان آذربایجان غربی
@@ -430,6 +460,16 @@ Summaries by Neshagostar Pardis; follow the source link for the official notice.
 - خلاصه: مناقصه اجرای انشعابات فاضلاب در استان فارس.
 - صفحه: https://neshagostar-pardis.github.io/tenders/1405/10/08/#t-adaab13ec8
 - منبع: https://www.hezarehinfo.net/tenders/nid11585772
+
+### مناقصه احداث ایستگاه پمپاژ و احیای شبکه جمع آوری فاضلاب نواحی توانبخشی و گلسار رشت
+- نوع: مناقصه
+- استان: گیلان
+- مهلت: 2026-12-31 (۱۰ دی ۱۴۰۵)
+- انتشار: 2026-12-28 (۷ دی ۱۴۰۵)
+- محصول: شبکه جمع‌آوری فاضلاب، ایستگاه پمپاژ
+- خلاصه: مناقصه احداث ایستگاه پمپاژ و احیای شبکه جمع‌آوری فاضلاب نواحی توانبخشی و گلسار در رشت.
+- صفحه: https://neshagostar-pardis.github.io/tenders/1405/10/08/#t-2fe8c468ad
+- منبع: https://www.hezarehinfo.net/tenders/nid11582547
 
 ### مناقصه طراحی، ساخت، نصب و بهره برداری از سامانه تصفیه فاضلاب بهداشتی شرکت فولاد جهان آرا اروند
 - نوع: مناقصه
@@ -516,16 +556,6 @@ Summaries by Neshagostar Pardis; follow the source link for the official notice.
 - صفحه: https://neshagostar-pardis.github.io/tenders/1405/10/07/#t-05b6c3804a
 - منبع: https://ariatender.net/%D8%A7%D8%B3%D8%AA%D8%B9%D9%84%D8%A7%D9%85-%D9%87%D8%A7/%D8%AA%D8%A7%D8%B3%DB%8C%D8%B3%D8%A7%D8%AA-%D8%A7%D9%84%DA%A9%D8%AA%D8%B1%DB%8C%DA%A9%DB%8C-%D9%88-%D9%85%DA%A9%D8%A7%D9%86%DB%8C%DA%A9%DB%8C/%D8%B3%D9%87-%D8%B1%D8%A7%D9%87%DB%8C-%D9%88%D8%B2%D8%A7%D9%86%D9%88-%D9%81%D8%A7%D8%B6%D9%84%D8%A7%D8%A8%DB%8C-%DA%A9%D8%A7%D8%B1%D9%88%DA%AF%DB%8C%D8%AA-%D9%BE%D9%84%DB%8C-%D8%A7%D8%AA%DB%8C%D9%84%D9%86-%D8%B7%D8%A8%D9%82-%D9%81%D8%B1%D9%85-%D9%88%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%D9%81%D9%86%DB%8C-%D9%BE%DB%8C%D9%88%D8%B3%D8%AA-، https://mozayedemonaghese.com/front/front/post/4/1887762/%D8%B3%D9%87_%D8%B1%D8%A7%D9%87%DB%8C_%D9%88%D8%B2%D8%A7%D9%86%D9%88_%D9%81%D8%A7%D8%B6%D9%84%D8%A7%D8%A8%DB%8C_%DA%A9%D8%A7%D8%B1%D9%88%DA%AF%DB%8C%D8%AA_%D9%BE%D9%84%DB%8C_%D8%A7%D8%AA%DB%8C%D9%84%D9%86_%D8%B7%D8%A8%D9%82_%D9%81%D8%B1%D9%85_%D9%88%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA_%D9%81%D9%86%DB%8C_%D9%BE%DB%8C%D9%88%D8%B3%D8%AA/%D9%BE%D9%84%DB%8C_%D8%A7%D8%AA%DB%8C%D9%84%D9%86، https://irantender.net/user.php?section=tender&category=details&id=6291292
 
-### استعلام توسعه ی بخشی از شبکه اصلی جمع آوری فاضلاب شهر شیرین سو کبودرآهنگ
-- نوع: استعلام
-- کارفرما: شرکت آب و فاضلاب استان همدان
-- استان: همدان / همدان
-- مهلت: 2026-12-31 (۱۰ دی ۱۴۰۵)
-- محصول: شبکه جمع‌آوری فاضلاب
-- خلاصه: توسعه بخشی از شبکه اصلی جمع‌آوری فاضلاب شهر شیرین‌سو در کبودرآهنگ توسط آب و فاضلاب استان همدان.
-- صفحه: https://neshagostar-pardis.github.io/tenders/1405/10/07/#t-0c2b130475
-- منبع: https://mozayedemonaghese.com/front/front/post/4/1894250/%D8%AA%D9%88%D8%B3%D8%B9%D9%87_%DB%8C_%D8%A8%D8%AE%D8%B4%DB%8C_%D8%A7%D8%B2_%D8%B4%D8%A8%DA%A9%D9%87_%D8%A7%D8%B5%D9%84%DB%8C_%D8%AC%D9%85%D8%B9_%D8%A2%D9%88%D8%B1%DB%8C_%D9%81%D8%A7%D8%B6%D9%84%D8%A7%D8%A8_%D8%B4%D9%87%D8%B1_%D8%B4%DB%8C%D8%B1%DB%8C%D9%86_%D8%B3%D9%88_%DA%A9%D8%A8%D9%88%D8%AF%D8%B1%D8%A2%D9%87%D9%86%DA%AF/%D9%BE%DB%8C%D9%85%D8%A7%D9%86%DA%A9%D8%A7%D8%B1%D8%A7%D9%86_%D8%A2%D8%A8_%D9%88_%D9%81%D8%A7%D8%B6%D9%84%D8%A7%D8%A8
-
 ### استعلام تهیه مصالح و اجرای بهسازی تصفیه فاضلاب ۷۵ متر مکعبی بیمارستان حاج محمود حاج حیدرشهرستان لامرد به مشخصات پیوست مهندس سلیمانی ۰۹۰۳۹۵۵۱۷۶۵
 - نوع: استعلام
 - کارفرما: دانشگاه علوم پزشکی و خدمات بهداشتی درمانی
@@ -545,6 +575,16 @@ Summaries by Neshagostar Pardis; follow the source link for the official notice.
 - خلاصه: استعلام اجرای شبکه فاضلاب آناخاتون توسط شرکت خانه‌سازی پیش‌ساخته آذربایجان در تبریز.
 - صفحه: https://neshagostar-pardis.github.io/tenders/1405/10/07/#t-dbdd7d06fb
 - منبع: https://mozayedemonaghese.com/front/front/post/4/1887524/%D8%A7%D8%AC%D8%B1%D8%A7%DB%8C_%D8%B4%D8%A8%DA%A9%D9%87_%D9%81%D8%A7%D8%B6%D9%84%D8%A7%D8%A8_%D8%A2%D9%86%D8%A7%D8%AE%D8%A7%D8%AA%D9%88%D9%86/%D9%BE%DB%8C%D9%85%D8%A7%D9%86%DA%A9%D8%A7%D8%B1%D8%A7%D9%86_%D8%A2%D8%A8_%D9%88_%D9%81%D8%A7%D8%B6%D9%84%D8%A7%D8%A8
+
+### استعلام توسعه ی بخشی از شبکه اصلی جمع آوری فاضلاب شهر شیرین سو کبودرآهنگ
+- نوع: استعلام
+- کارفرما: شرکت آب و فاضلاب استان همدان
+- استان: همدان / همدان
+- مهلت: 2026-12-31 (۱۰ دی ۱۴۰۵)
+- محصول: شبکه جمع‌آوری فاضلاب
+- خلاصه: توسعه بخشی از شبکه اصلی جمع‌آوری فاضلاب شهر شیرین‌سو در کبودرآهنگ توسط آب و فاضلاب استان همدان.
+- صفحه: https://neshagostar-pardis.github.io/tenders/1405/10/07/#t-0c2b130475
+- منبع: https://mozayedemonaghese.com/front/front/post/4/1894250/%D8%AA%D9%88%D8%B3%D8%B9%D9%87_%DB%8C_%D8%A8%D8%AE%D8%B4%DB%8C_%D8%A7%D8%B2_%D8%B4%D8%A8%DA%A9%D9%87_%D8%A7%D8%B5%D9%84%DB%8C_%D8%AC%D9%85%D8%B9_%D8%A2%D9%88%D8%B1%DB%8C_%D9%81%D8%A7%D8%B6%D9%84%D8%A7%D8%A8_%D8%B4%D9%87%D8%B1_%D8%B4%DB%8C%D8%B1%DB%8C%D9%86_%D8%B3%D9%88_%DA%A9%D8%A8%D9%88%D8%AF%D8%B1%D8%A2%D9%87%D9%86%DA%AF/%D9%BE%DB%8C%D9%85%D8%A7%D9%86%DA%A9%D8%A7%D8%B1%D8%A7%D9%86_%D8%A2%D8%A8_%D9%88_%D9%81%D8%A7%D8%B6%D9%84%D8%A7%D8%A8
 
 ### خرید لوله کاروگیت ۲۵۰ سنگین با اتصالات
 - نوع: استعلام
@@ -627,23 +667,13 @@ Summaries by Neshagostar Pardis; follow the source link for the official notice.
 - صفحه: https://neshagostar-pardis.github.io/tenders/1405/10/06/#t-2f4371482a
 - منبع: https://ariatender.net/%D9%85%D9%86%D8%A7%D9%82%D8%B5%D8%A7%D8%AA/%D8%A2%D8%A8-%D9%88-%D9%81%D8%A7%D8%B6%D9%84%D8%A7%D8%A8/%D8%A7%D8%B5%D9%84%D8%A7%D8%AD-%D9%88-%D8%AA%D9%88%D8%B3%D8%B9%D9%87-%D8%B4%D8%A8%DA%A9%D9%87-%D9%81%D8%A7%D8%B6%D9%84%D8%A7%D8%A8-%D9%85%D9%86%D8%B7%D9%82%D9%87-%D9%BE%D9%86%D8%AC-%D8%A8%D8%A7-%D8%A7%D8%B1%D8%B2%DB%8C%D8%A7%D8%A8%DB%8C-%DA%A9%DB%8C%D9%81%DB%8C-%D8%B4%D9%85%D8%A7%D8%B1%D9%87-291-4-405
 
-### استعلام بها مخزن پلی اتیلن سه لایه
-- نوع: مناقصه
-- استان: خراسان رضوی
-- مهلت: 2026-12-30 (۹ دی ۱۴۰۵)
-- انتشار: 2026-12-24 (۳ دی ۱۴۰۵)
-- محصول: مخزن پلی اتیلن، مخزن سه لایه
-- خلاصه: استعلام بها برای تامین مخزن پلی اتیلن سه لایه در استان خراسان رضوی است.
-- صفحه: https://neshagostar-pardis.github.io/tenders/1405/10/04/#t-e6bb6f275d
-- منبع: https://irantender.net/user.php?section=tender&category=details&id=6287699
-
 ## قیمت پلی‌اتیلن در بورس کالا (تومان بر کیلوگرم)
 
 Average traded price per grade on the Iran Mercantile Exchange (ime.co.ir), as republished by iranzayeat.com; recorded daily here. Pages: https://neshagostar-pardis.github.io/hdpe/
 
 | کلاس | گرید | تاریخ | قیمت روز | ماه | میانگین ماه |
 |---|---|---|---:|---|---:|
-| PE100 | CRP100N | 2026-12-31 | 224,870 | 1405-09 | 227,170 |
+| PE100 | CRP100N | 2027-01-01 | 224,870 | 1405-09 | 227,170 |
 | PE100 | CRP100N |  |  | 1405-08 | 241,730 |
 | PE100 | CRP100N |  |  | 1405-07 | 213,920 |
 | PE100 | CRP100N |  |  | 1405-06 | 151,750 |
@@ -651,7 +681,7 @@ Average traded price per grade on the Iran Mercantile Exchange (ime.co.ir), as r
 | PE100 | CRP100N |  |  | 1405-04 | 157,250 |
 | PE100 | CRP100N |  |  | 1405-03 | 133,460 |
 | PE100 | CRP100N |  |  | 1405-02 | 120,570 |
-| PE80 | EX3 | 2026-12-31 | 214,600 | 1405-09 | 216,830 |
+| PE80 | EX3 | 2027-01-01 | 214,600 | 1405-09 | 216,830 |
 | PE80 | EX3 |  |  | 1405-08 | 230,280 |
 | PE80 | EX3 |  |  | 1405-07 | 202,060 |
 | PE80 | EX3 |  |  | 1405-06 | 144,670 |
